@@ -1,0 +1,244 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Назарова Л.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика предприятия (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика предприятия (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Психология управления (лекц.)",
+        "teacher": "Саврилова Н.С.",
+        "time": "16:55-18:20",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Методы принятия управленческих решений (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Методы принятия управленческих решений (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы отраслевых технологий (лекц.)",
+        "teacher": "Блоков М.П.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы отраслевых технологий (прак.)",
+        "teacher": "Блоков М.П.",
+        "time": "15:20-16:45",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Тенденция современной медиаиндустрии (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Тенденция современной медиаиндустрии (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "16:55-18:20",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Бухгалтерский и управленческий учет (лекц.)",
+        "teacher": "Тараненко Е.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Технические средства в медиаиндустрии (лекц.)",
+        "teacher": "Дроздова Е.Н.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технические средства в медиаиндустрии (прак.)",
+        "teacher": "Исаенко Д.И.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Назарова Л.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Статистика (лекц.)",
+        "teacher": "Короткова И.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Статистика (прак.)",
+        "teacher": "Короткова И.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика предприятия (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Методы принятия управленческих решений (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Методы принятия управленческих решений (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "16:55-18:20",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Психология управления (прак.)",
+        "teacher": "Саврилова Н.С.",
+        "time": "15:20-16:45",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Психология управления (прак.)",
+        "teacher": "Саврилова Н.С.",
+        "time": "16:55-18:20",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Бухгалтерский и управленческий учет (прак.)",
+        "teacher": "Шабушкина М.С.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Бухгалтерский и управленческий учет (прак.)",
+        "teacher": "Шабушкина М.С.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

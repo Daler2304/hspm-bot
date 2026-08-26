@@ -1,0 +1,167 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Редакторская подготовка изданий (лекц.)",
+        "teacher": "Вилков М.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Управление издательским проектом (лекц.)",
+        "teacher": "Бояркина П.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Управление издательским проектом (лекц.)",
+        "teacher": "Бояркина П.В.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Маркетинговые коммуникации в книгоиздательском деле (лекц.)",
+        "teacher": "Бруев А.А.",
+        "time": "18:30-20:00",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Маркетинговые коммуникации в книгоиздательском деле (прак.)",
+        "teacher": "Бруев А.А.",
+        "time": "20:10-21:40",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Редакторская подготовка изданий (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка изданий (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Управление издательским проектом (прак.)",
+        "teacher": "Бояркина П.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление издательским проектом (прак.)",
+        "teacher": "Бояркина П.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Редакторская подготовка периодических изданий (лекц.)",
+        "teacher": "Вилков М.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка периодических изданий (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

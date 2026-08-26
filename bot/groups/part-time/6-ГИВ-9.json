@@ -1,0 +1,146 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Культурология (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Техника печатной графики (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д301     Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "История печатно-графического искусства и книги (лекц.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Графический дизайн (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

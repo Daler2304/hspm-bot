@@ -1,0 +1,195 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Социология журналистики (лекц.)",
+        "teacher": "Колодиев Н.Н.",
+        "time": "18:30-20:00",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Медиадизайн (лекц.)",
+        "teacher": "Левичева О.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Современная журналистика новостей (лекц.)",
+        "teacher": "Коростелев А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Научно-популярная журналистика (лекц.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Социальная адаптация журналиста (лекц.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Социальная адаптация журналиста (прак..)",
+        "teacher": "Гринфельд В.А.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Интегрированные маркетинговые коммуникации (лекц.)",
+        "teacher": "Мержиевская Л.И.",
+        "time": "18:30-20:00",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Интегрированные маркетинговые коммуникации (прак.)",
+        "teacher": "Мержиевская Л.И.",
+        "time": "20:10-21:40",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Современная журналистика новостей (прак.)",
+        "teacher": "Коростелев А.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современная журналистика новостей (прак.)",
+        "teacher": "Коростелев А.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Социология журналистики (прак.)",
+        "teacher": "Колодиев Н.Н.",
+        "time": "18:30-20:00",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Социология журналистики (прак.)",
+        "teacher": "Колодиев Н.Н.",
+        "time": "20:10-21:40",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Медиадизайн (прак.)",
+        "teacher": "Левичева О.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Медиадизайн (прак.)",
+        "teacher": "Левичева О.С.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Научно-популярная журналистика (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "18:30-20:00",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Научно-популярная журналистика (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "20:10-21:40",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

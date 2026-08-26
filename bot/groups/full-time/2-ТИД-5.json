@@ -1,0 +1,272 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (л.р.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (л.р.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Макетирование и дизайн упаковочной продукции (лекц.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Органическая химия (лекц.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Органическая химия (лекц.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы полиграфических и упаковочных производств (лекц.)",
+        "teacher": "Чижевский К.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы полиграфических и упаковочных производств (лекц.)",
+        "teacher": "Чижевский К.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Макетирование и дизайн упаковочной продукции (прак.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Макетирование и дизайн упаковочной продукции (прак.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Поиск научной информации (лекц.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы проектной деятельности  (лекц.)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "8:30-9:55",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы проектной деятельности  (лекц.)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "10:05-11:30",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Органическая химия (л.р.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Органическая химия (л.р.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы полиграфических и упаковочных производств (прак.)",
+        "teacher": "Чижевский К.А.",
+        "time": "13:45-15:10",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы полиграфических и упаковочных производств (прак.)",
+        "teacher": "Чижевский К.А.",
+        "time": "15:20-16:45",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Поиск научной информации (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Поиск научной информации (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы проектной деятельности  (прак. - 12.09, 10.10, 07.11, 05.12)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "13:45-15:10",
+        "auditory": "В204",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы проектной деятельности  (прак. - 12.09, 10.10, 07.11, 05.12)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "15:20-16:45",
+        "auditory": "В204",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

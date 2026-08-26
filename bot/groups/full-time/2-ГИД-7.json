@@ -1,0 +1,251 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Организационное поведение (лекц.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "8:30-9:55",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Леонова Л. А.",
+        "time": "11:40-13:05",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Леонова Л. А.",
+        "time": "13:45-15:10",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Цветкова Е.Г.",
+        "time": "15:20-16:45",
+        "auditory": "Д111",
+        "location": ""
+      },
+      {
+        "subject": "Ин. язык (прак. - 2 п.) Иванюк Ф.М., Д103; (прак. - 3 п.)",
+        "teacher": "Смирнова Ю.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д239",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Теория и практика связей с общественностью (лекц.)",
+        "teacher": "Митрофанова Т.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы менеджмента (лекц.)",
+        "teacher": "Тараненко Е.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Теория и практика рекламы (лекц.)",
+        "teacher": "Богданова Р.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Теория и практика рекламы (прак.)",
+        "teacher": "Богданова Р.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Теория и практика рекламы (прак.)",
+        "teacher": "Богданова Р.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Социология и психология массовых коммуникаций (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Социология и психология массовых коммуникаций (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Леонова Л. А.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Леонова Л. А.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Организационное поведение (прак.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "11:40-13:05",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Цветкова Е.Г.",
+        "time": "15:20-16:45",
+        "auditory": "Д111",
+        "location": ""
+      },
+      {
+        "subject": "Ин. язык (прак. - 2 п.) Иванюк Ф.М., Д103; (прак. - 3 п.)",
+        "teacher": "Смирнова Ю.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д239",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы менеджмента (прак.)",
+        "teacher": "Тараненко Е.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы менеджмента (прак.)",
+        "teacher": "Тараненко Е.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Теория и практика связей с общественностью (прак.)",
+        "teacher": "Митрофанова Т.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Теория и практика связей с общественностью (прак.)",
+        "teacher": "Митрофанова Т.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы проектной деятельности (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Социология и психология массовых коммуникаций (прак.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "15:20-16:45",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Социология и психология массовых коммуникаций (прак.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "16:55-18:20",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

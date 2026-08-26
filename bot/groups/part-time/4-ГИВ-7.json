@@ -1,0 +1,174 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Орлова А.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности (прак.)",
+        "teacher": "Орлова А.О.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык в профессиональной сфере (прак. - 1 п.) Мхитарян Г.Т.; (прак. - 2 п.) Кручинина А.А.",
+        "teacher": "",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык в профессиональной сфере (прак. - 1 п.) Мхитарян Г.Т.; (прак. - 2 п.) Кручинина А.А.",
+        "teacher": "",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Дизайн в рекламе (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "18:30-20:00",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Дизайн в рекламе (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "20:10-21:40",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы цифровых коммуникаций (лекц.)",
+        "teacher": "Матвеева М.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Дизайн в рекламе (лекц.)",
+        "teacher": "Сонина О.Э.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Семиотика коммуникаций (лекц.)",
+        "teacher": "Ломова И.О.",
+        "time": "18:30-20:00",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Семиотика коммуникаций (прак.)",
+        "teacher": "Ломова И.О.",
+        "time": "20:10-21:40",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Разработка рекламной продукции (лекц.)",
+        "teacher": "Митрофанова Т.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Разработка рекламной продукции (прак.)",
+        "teacher": "Митрофанова Т.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "18:30-20:00",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "20:10-21:40",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Бизнес-планирование (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Бизнес-планирование (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы видео- и аудиомонтажа (лекц.)",
+        "teacher": "Головко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы видео- и аудиомонтажа (лекц.)",
+        "teacher": "Головко А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Деловой ин. язык для командопостроения в медиакомпании (прак. - 1 п.)",
+        "teacher": "Назарова Л.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Логистика (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Логистика (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Маркетинг (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Маркетинг (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Управление процессом формирования медиабренда (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Деловой ин. язык для командопостроения в медиакомпании (прак. - 2 п.)",
+        "teacher": "Елистратова Е.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Управление интеллектуальной собственностью в медиабизнесе (лекц.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление процессом формирования медиабренда (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление процессом формирования медиабренда (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Бизнес-планирование (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Бизнес-планирование (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы видео- и аудиомонтажа (прак.)",
+        "teacher": "Головко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы видео- и аудиомонтажа (прак.)",
+        "teacher": "Головко А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Деловой ин. язык для командопостроения в медиакомпании (прак. - 1 п.)",
+        "teacher": "Назарова Л.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Логистика (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Логистика (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Маркетинг (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "11:40-13:05",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Маркетинг (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "13:45-15:10",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Деловой ин. язык для командопостроения в медиакомпании (прак. - 2 п.)",
+        "teacher": "Елистратова Е.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Управление интеллектуальной собственностью в медиабизнесе (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление интеллектуальной собственностью в медиабизнесе (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

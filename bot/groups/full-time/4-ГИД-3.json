@@ -1,0 +1,279 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Философия (лекц.)",
+        "teacher": "Краева Л.Б.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Философия (лекц.)",
+        "teacher": "Краева Л.Б.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Корпоративные медиа (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "16:55-18:20",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Экономика конвергентных СМИ (лекц.)",
+        "teacher": "Сорвина Т.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Конфессиональные СМИ (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "16:55-18:20",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Медиадизайн (лекц.)",
+        "teacher": "Левичева О.С.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Психология журналистики (лекц.)",
+        "teacher": "Васильева М.Г.",
+        "time": "13:45-15:10",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Экономика конвергентных СМИ (прак.)",
+        "teacher": "Сорвина Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Психология журналистики (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "16:55-18:20",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Интерактивные технологии в медиа (лекц.)",
+        "teacher": "Якунин А.В.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (прак.)",
+        "teacher": "Сафронова С.С.",
+        "time": "11:40-13:05",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Мастерство ведущего теле- и радиопрограмм (прак.)",
+        "teacher": "Сафронова С.С.",
+        "time": "13:45-15:10",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Медиадизайн (прак. - 1 п.)",
+        "teacher": "Левичева О.С.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Медиадизайн (прак. - 1 п.)",
+        "teacher": "Левичева О.С.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Медиадизайн (прак. - 2 п.)",
+        "teacher": "Левичева О.С.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Медиадизайн (прак. - 2 п.)",
+        "teacher": "Левичева О.С.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Экономика конвергентных СМИ (лекц.) Сорвина Т.А",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Социальная адаптация журналиста (лекц.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Корпоративные медиа (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Корпоративные медиа (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "16:55-18:20",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Конфессиональные СМИ (лекц.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Философия (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "15:20-16:45",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Философия (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "16:55-18:20",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Социальная адаптация журналиста (прак.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Социальная адаптация журналиста (прак.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Интерактивные технологии в медиа (прак.)",
+        "teacher": "Якунин А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Интерактивные технологии в медиа (прак.)",
+        "teacher": "Якунин А.В.",
+        "time": "16:55-18:20",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Конфессиональные СМИ (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Психология журналистики (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "15:20-16:45",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Экономика конвергентных СМИ (прак.) Сорвина Т.А",
+        "teacher": "",
+        "time": "16:55-18:20",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

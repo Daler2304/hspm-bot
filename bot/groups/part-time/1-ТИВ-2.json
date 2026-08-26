@@ -1,0 +1,209 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История дизайна (лекц.)",
+        "teacher": "Смирнов А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика и дизайн (лекц.)",
+        "teacher": "Трубникова А.М.",
+        "time": "20:10-21:40",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Компьютерная графика и дизайн (прак.)",
+        "teacher": "Трубникова А.М.",
+        "time": "18:30-20:00",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика и дизайн (прак.)",
+        "teacher": "Трубникова А.М.",
+        "time": "20:10-21:40",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Улевич Е.С.",
+        "time": "10:05-11:30",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Улевич Е.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Информационные технологии (прак. - 14.09, 12.10, 09.11, 07.12)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак. - 14.09, 12.10, 09.11, 07.12)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Введение в дизайн (лекц.)",
+        "teacher": "Трубникова А.М.",
+        "time": "18:30-20:00",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в дизайн (прак.)",
+        "teacher": "Трубникова А.М.",
+        "time": "20:10-21:40",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Голенева О.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д111",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Голенева О.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д111",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Библиография (лекц.)",
+        "teacher": "Беленькая ТЛ., с 14.",
+        "time": "18:30-20:00",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Библиография (прак.)",
+        "teacher": "Беленькая ТЛ., с 14.",
+        "time": "20:10-21:40",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Русская литература XX в. (лекц.)",
+        "teacher": "Гордович К.Д.",
+        "time": "18:30-20:00",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русская литература XX в. (прак.)",
+        "teacher": "Гордович К.Д.",
+        "time": "20:10-21:40",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Современное издательское дело (лекц.)",
+        "teacher": "Аверина Н.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы художественного перевода (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "18:30-20:00",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы художественного перевода (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "20:10-21:40",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Современное издательское дело (прак.)",
+        "teacher": "Аверина Н.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современное издательское дело (прак.)",
+        "teacher": "Аверина Н.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Правоведение (лекц.)",
+        "teacher": "Игнатушко И.В.",
+        "time": "18:30-20:00",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Правоведение (прак.)",
+        "teacher": "Игнатушко И.В.",
+        "time": "20:10-21:40",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Правовые основы издательского дела (лекц.)",
+        "teacher": "Филюгина В.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правовые основы издательского дела (прак.)",
+        "teacher": "Филюгина В.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Методика редактирования текста  (лекц.)",
+        "teacher": "Клименко А.Д.",
+        "time": "18:30-20:00",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Методика редактирования текста  (прак.)",
+        "teacher": "Клименко А.Д.",
+        "time": "20:10-21:40",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Менеджмент в медиасфере (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Менеджмент в медиасфере (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

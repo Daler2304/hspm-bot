@@ -1,0 +1,293 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Ин. язык (прак - 1 п.) Голенева О.А., В204; (прак - 2 п.) Багров Ю.Д., В201",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": null,
+        "location": null
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Лейбель Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Организационное поведение (лекц.)",
+        "teacher": "Карпова Е.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 3 п.)",
+        "teacher": "Кручинина А.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Аналитическая журналистика (лекц.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Стилистика и литературное редактирование (лекц.)",
+        "teacher": "Мельничук В.А.",
+        "time": "11:40-13:05",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Радиожурналистика (лекц.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Лейбель Е.А.",
+        "time": "15:20-16:45",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Организационное поведение (прак.)",
+        "teacher": "Карпова Е.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Производственная практика (первая профессионально-творческая практика) (прак.)",
+        "teacher": "Головко А.Д.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Производственная практика (первая профессионально-творческая практика) (прак.)",
+        "teacher": "Головко А.Д.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Безопасность жизнедеятельности, часть 2 (лекц.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 2 (прак.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Радиожурналистика (прак. - 1 п.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Радиожурналистика (прак. - 1 п.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Ин. язык (прак - 1 п.) Голенева О.А., В204; (прак - 2 п.) Багров Ю.Д., В201",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": null,
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак. - 3 п.)",
+        "teacher": "Кручинина А.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (прак. - 22.09, 20.10, 17.11, 15.12)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "13:45-15:10",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (прак. - 22.09, 20.10, 17.11, 15.12)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "15:20-16:45",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Стилистика и литературное редактирование (прак.)",
+        "teacher": "Мельничук В.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Стилистика и литературное редактирование (прак.)",
+        "teacher": "Мельничук В.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы проектной деятельности (прак.) Рыжих Л.В",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Аналитическая журналистика (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "11:40-13:05",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Банцер Е.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Банцер Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (лекц.)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Лейбель Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Банцер Е.А.",
+        "time": "11:40-13:05",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Банцер Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Радиожурналистика (прак. - 2 п.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Радиожурналистика (прак. - 2 п.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

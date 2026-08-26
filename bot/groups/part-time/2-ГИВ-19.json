@@ -1,0 +1,181 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Общее книговедение (лекц.)",
+        "teacher": "Старковская О.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Общее книговедение (прак.)",
+        "teacher": "Старковская О.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы редактирования (лекц.)",
+        "teacher": "Романова А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практ. и функц. стилистика совр. русского языка (лекц.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практ. и функц. стилистика совр. русского языка (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История русской литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Основы редактирования (прак.)",
+        "teacher": "Романова А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы редактирования (прак.)",
+        "teacher": "Романова А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д301",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектной деятельности (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Мировая история (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "18:30-20:00",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Мировая история (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

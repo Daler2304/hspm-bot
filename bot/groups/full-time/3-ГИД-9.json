@@ -1,0 +1,503 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Пластическая анатомия (лекц.)",
+        "teacher": "Карпова А.Л.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Искусство шрифта (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Композиция изданий (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Худож.-техн. редактирование спец. изданий (прак. - 1 п.)",
+        "teacher": "Адамантова И.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Худ.-техн. ред. спец. изд. (прак. - 1 п.)",
+        "teacher": "Адамантова И.В.",
+        "auditory": "Д234",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Осн. вект. и растр. графики в дизайне (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы вект. и растр. графики в дизайне (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак.- 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак.- 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Худ.-технич. редактирование спец. изданий (прак. - 1 п.)",
+        "teacher": "Адамантова И.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3, Д234;  Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3, Д234;  Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История зарубежного искусства и культуры (лекц.)",
+        "teacher": "Махо П.Г.",
+        "time": "15:20-16:45",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История отечественного искусства и культуры (лекц.)",
+        "teacher": "Полончук Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Карпова А.Л.",
+        "time": "11:40-13:05",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Карпова А.Л.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Классическая акварель (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "ДД323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Классическая акварель (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Худож.-техн. редактирование спец. изданий (прак. - 2 п.)",
+        "teacher": "Адамантова И.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Худ.-техн. ред. спец. изд. (прак. - 2 п.)",
+        "teacher": "Адамантова И.В.",
+        "auditory": "Д234",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Осн. вект. и растр. графики в дизайне (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы вект. и растр. графики в дизайне (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Худ.-технич. редактирование спец. изданий (прак. - 2 п.)",
+        "teacher": "Адамантова И.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иск. шрифта (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3, Д234; Классическая акварель (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иск. шрифта (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3, Д234; Классическая акварель (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История зарубежного искусства и культуры (лекц.)",
+        "teacher": "Махо П.Г.",
+        "time": "15:20-16:45",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История зарубежного искусства и культуры (прак.)",
+        "teacher": "Махо П.Г.",
+        "time": "16:55-18:20",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История отечественного искусства и культуры (лекц.)",
+        "teacher": "Полончук Т.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История отечественного искусства и культуры (прак.)",
+        "teacher": "Полончук Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

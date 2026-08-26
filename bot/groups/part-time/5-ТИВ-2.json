@@ -1,0 +1,167 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Гейм-дизайн и разработка видеоигр (лекц.)",
+        "teacher": "Дроздова Е.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технические средства дизайна (лекц.)",
+        "teacher": "Зарх Л.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Технические средства дизайна (прак.)",
+        "teacher": "Зарх Л.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы светотехники (лекц.)",
+        "teacher": "Данилов С.Н.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Системы искусственного интеллекта (лекц.)",
+        "teacher": "Белая Т.И.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Системы управления контентом (лекц.)",
+        "teacher": "Кокорева А.Д, Жуков А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Системы управления контентом (прак.)",
+        "teacher": "Жуков А.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Гейм-дизайн и разработка видеоигр (прак.)",
+        "teacher": "Гавенко Н.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Гейм-дизайн и разработка видеоигр (прак.)",
+        "teacher": "Гавенко Н.С.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы светотехники (прак.)",
+        "teacher": "Данилов С.Н.",
+        "time": "18:30-20:00",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Системы искусственного интеллекта (прак.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

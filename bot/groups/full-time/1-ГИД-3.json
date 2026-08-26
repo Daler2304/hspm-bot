@@ -1,0 +1,307 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Основы российской государственности (лекц. - 14.09, 28.09)",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 14.09, 28.09, 12.10, 26.10, 09.11, 23.11)",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "10:05-11:30",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы журналистской деятельности (прак.)",
+        "teacher": "Сафронова С.С.",
+        "time": "11:40-13:05",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "13:45-15:10",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "15:20-16:45",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Современный русский язык (лекц.)",
+        "teacher": "Балакай А.А.",
+        "time": "11:40-13:05",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современный русский язык (лекц.)",
+        "teacher": "Балакай А.А.",
+        "time": "13:45-15:10",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Журналистика печатных СМИ (лекц.)",
+        "teacher": "Шелонаев С.И.",
+        "time": "15:20-16:45",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы теории журналистики (лекц.)",
+        "teacher": "Колодиев Н.Н.",
+        "time": "16:55-18:20",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Художественно-публицистические жанры (прак. - 03.09, 01.10, 29.10, 26.11)",
+        "teacher": "Шелонаев С.И.",
+        "time": "13:45-15:10",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Художественно-публицистические жанры (прак. - 03.09, 01.10, 29.10, 26.11)",
+        "teacher": "Шелонаев С.И.",
+        "time": "15:20-16:45",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "8:30-9:55",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "10:05-11:30",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Художественно-публицистические жанры (лекц.)",
+        "teacher": "Шелонаев С.И.",
+        "time": "11:40-13:05",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "10:05-11:30",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Основы журналистской деятельности (лекц.)",
+        "teacher": "Ильченко С.Н.",
+        "time": "13:45-15:10",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы теории журналистики (прак.)",
+        "teacher": "Колодиев Н.Н.",
+        "time": "15:20-16:45",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "10:05-11:30",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Журналистика печатных СМИ (прак.)",
+        "teacher": "Булычев Г.И.",
+        "time": "11:40-13:05",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Современный русский язык (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "8:30-9:55",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современный русский язык (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "10:05-11:30",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "11:40-13:05",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "13:45-15:10",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "8:30-9:55",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "10:05-11:30",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Краева Л.Б.",
+        "time": "11:40-13:05",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "13:45-15:10",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "10:05-11:30",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "11:40-13:05",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

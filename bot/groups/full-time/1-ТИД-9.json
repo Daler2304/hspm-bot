@@ -1,0 +1,265 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Цуканова И.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Цуканова И.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "14:30-16:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Смирнова Ю.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономическая теория (лекц.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономическая теория (лекц.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "История управленческой мысли (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История управленческой мысли (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д111",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Деловые коммуникации и документирование (лекц.)",
+        "teacher": "Люльева Д.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Клименко А.В.",
+        "time": "11:40-13:05",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Клименко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Клименко А.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Клименко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Основы российской государственности (лекц. - 07.09, 21.09)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 07.09, 21.09, 05.10, 19.10, 02.11, 16.11)",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "14:30-16:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Смирнова Ю.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономическая теория (прак.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономическая теория (прак.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Экономическая теория (прак.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "11:40-13:05",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История управленческой мысли (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д111",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Деловые коммуникации и документирование (прак.)",
+        "teacher": "Люльева Д.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Клименко А.В.",
+        "time": "11:40-13:05",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Клименко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Правоведение (лекц.)",
+        "teacher": "Зарубкина О.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правоведение (прак.)",
+        "teacher": "Зарубкина О.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

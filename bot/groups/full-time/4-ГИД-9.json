@@ -1,0 +1,496 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "time": "10:05-11:30",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, ч. 1 (лекц.)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Графический дизайн (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Декоративно-прикладная графика (прак. - 2 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Графический дизайн (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "3; Декоративно-прикладная графика (прак. - 2 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "16:55-18:20",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "10:05-11:30",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "10:05-11:30",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Безопасность жизнедеятельности, ч. 1 (прак. - 04.09, 02.10, 30.10, 27.11)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "11:40-13:05",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, ч. 1 (прак. - 04.09, 02.10, 30.10, 27.11)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "13:15-14:40",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "time": "16:55-18:20",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Компьютерная графика (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "11:40-13:05",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правоведение (лекц.)",
+        "teacher": "Зарубкина О.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правоведение (прак.)",
+        "teacher": "Зарубкина О.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "time": "10:05-11:30",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Декоративно-прикладная графика (прак. - 1 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д328           Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Декоративно-прикладная графика (прак. - 1 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д328           Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Графический дизайн (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Графический дизайн (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "10:05-11:30",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "10:05-11:30",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "10:05-11:30",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Карпова А.Л.",
+        "time": "16:55-18:20",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Компьютерная графика (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "11:40-13:05",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 2 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика иллюстрирования книги (прак. - 1 п.)",
+        "teacher": "Евменова А.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Безопасность жизнедеятельности, ч. 2 (лекц.)",
+        "teacher": "Дживан В.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, ч. 2 (прак.)",
+        "teacher": "Дживан В.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Методика научных исследований и арт-рынок (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Методика научных исследований и арт-рынок (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

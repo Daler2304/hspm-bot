@@ -1,0 +1,181 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Орлова А.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности (прак.)",
+        "teacher": "Орлова А.О.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Медиарилейшнз (лекц.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Медиарилейшнз (прак.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Организация работы пресс-служб (лекц. - 03.09, 17.09, 01.10, 15.10)",
+        "teacher": "Горбунова Л.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Организация работы пресс-служб (лекц. - 03.09, 17.09, 01.10, 15.10)",
+        "teacher": "Горбунова Л.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы цифровых коммуникаций (лекц.)",
+        "teacher": "Матвеева М.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Разработка PR-продукта (лекц.)",
+        "teacher": "Петрова И.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Разработка PR-продукта (лекц.)",
+        "teacher": "Петрова И.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык в профессиональной сфере (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык в профессиональной сфере (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Организация работы пресс-служб (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Организация работы пресс-служб (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "18:30-20:00",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "20:10-21:40",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

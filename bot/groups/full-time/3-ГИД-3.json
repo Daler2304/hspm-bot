@@ -1,0 +1,251 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Журналистика в этнокультурном пространстве (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Журналистика в этнокультурном пространстве (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кознова Н.Н.",
+        "time": "13:45-15:10",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кознова Н.Н.",
+        "time": "15:20-16:45",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Тележурналистика (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "10:05-11:30",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Правовые основы журналистики (лекц.)",
+        "teacher": "Карпов Д.Б.",
+        "time": "11:40-13:05",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Журналистика в этнокультурном пространстве (лекц.) Иванян",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Макетирование печатных СМИ (лекц.)",
+        "teacher": "Индутная Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Арт-журналистика (лекц.)",
+        "teacher": "Васильева М.Г.",
+        "time": "16:55-18:20",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Интернет-журналистика (лекц.)",
+        "teacher": "Якунин А.В.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Правовые основы журналистики (прак.)",
+        "teacher": "Карпов Д.Б.",
+        "time": "15:20-16:45",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория массовых коммуникаций (лекц.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "16:55-18:20",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Производ. практика (вторая профессионально-творческая практика) (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Производ. практика (вторая профессионально-творческая практика) (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История русской литературы (лекц.)",
+        "teacher": "Кознова Н.Н.",
+        "time": "13:45-15:10",
+        "auditory": "В523",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Арт-журналистика (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "15:20-16:45",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Арт-журналистика (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "16:55-18:20",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Теория массовых коммуникаций (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "В205",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория массовых коммуникаций (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "15:20-16:45",
+        "auditory": "В205",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Макетирование печатных СМИ (прак.)",
+        "teacher": "Индутная Т.А.",
+        "time": "10:05-11:30",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Макетирование печатных СМИ (прак.)",
+        "teacher": "Индутная Т.А.",
+        "time": "11:40-13:05",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Тележурналистика (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "8:30-9:55",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Тележурналистика (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "10:05-11:30",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Интернет-журналистика (прак.)",
+        "teacher": "Мержиевская Л.И.",
+        "time": "11:40-13:05",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Интернет-журналистика (прак.)",
+        "teacher": "Мержиевская Л.И.",
+        "time": "13:45-15:10",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

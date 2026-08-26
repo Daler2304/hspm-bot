@@ -1,0 +1,202 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Ломова И.О.",
+        "time": "18:30-20:00",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в коммуникационные специальности (лекц.)",
+        "teacher": "Смирнов А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Ингольд В.Г.",
+        "time": "18:30-20:00",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Медиаиндустрия в гражданском общесстве и массовая культура (лекц.)",
+        "teacher": "Корочкова С.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История рекламы и связей с общественностью (лекц. - 04.09, 18.09, 02.10, 16.10)",
+        "teacher": "Кардинская С.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История рекламы и связей с общественностью (лекц. - 04.09, 18.09, 02.10, 16.10)",
+        "teacher": "Кардинская С.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Введение в коммуникационные специальности (прак.)",
+        "teacher": "Ларина А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в коммуникационные специальности (прак.)",
+        "teacher": "Ларина А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Басенко Г.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Басенко Г.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Русский язык и культура речи (прак. - 09.09, 07.10, 04.11, 02.12)",
+        "teacher": "Ингольд В.Г.",
+        "time": "18:30-20:00",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак. - 09.09, 07.10, 04.11, 02.12)",
+        "teacher": "Ингольд В.Г.",
+        "time": "20:10-21:40",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Медиаиндустрия в гражданском общесстве и массовая культура (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "18:30-20:00",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Ломова И.О.",
+        "time": "20:10-21:40",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История рекламы и связей с общественностью (прак. - 11.09, 09.10, 06.11, 04.12)",
+        "teacher": "Кардинская С.В.",
+        "auditory": "Д008",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (прак. - 25.09, 23.10, 20.11, 18.12)",
+        "teacher": "Полончук Т.А.",
+        "auditory": "Д203",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История рекламы и связей с общественностью (прак. - 11.09, 09.10, 06.11, 04.12)",
+        "teacher": "Кардинская С.В.",
+        "auditory": "Д008",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (прак. - 25.09, 23.10, 20.11, 18.12)",
+        "teacher": "Полончук Т.А.",
+        "auditory": "Д203",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История литературы и искусства (лекц. - 12.09, 26.09, 10.10, 24.10)",
+        "teacher": "Полончук Т.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (лекц. - 12.09, 26.09, 10.10, 24.10)",
+        "teacher": "Полончук Т.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

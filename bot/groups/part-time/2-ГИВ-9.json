@@ -1,0 +1,167 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Живопись (прак.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История зарубежного искусства и культуры (лекц. - 15.09, 29.09, 13.10, 27.10)",
+        "teacher": "Махо П.Г.",
+        "time": "18:30-20:00",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История зарубежного искусства и культуры (лекц. - 15.09, 29.09, 13.10, 27.10)",
+        "teacher": "Махо П.Г.",
+        "time": "20:10-21:40",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Художественно-техн. редактирование специальных изданий (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Искусство шрифта (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Основы векторной и растровой графики в дизайне (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Рисунок (прак.)",
+        "teacher": "Симонова А.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак.)",
+        "teacher": "Симонова А.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Экономика (лекц. - 10.09, 24.09. 08.10, 22.10)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "18:30-20:00",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Экономика (лекц. - 10.09, 24.09. 08.10, 22.10)",
+        "teacher": "Мкртчян Т.Р.",
+        "time": "20:10-21:40",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

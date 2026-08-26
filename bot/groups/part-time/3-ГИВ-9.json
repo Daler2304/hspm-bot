@@ -1,0 +1,188 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Карпова А.Л.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Планирование карьеры и основы лидерства (лекц.)",
+        "teacher": "Саврилова Н.С.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Худ.-техническое редактирование специальных изданий (прак.)",
+        "teacher": "Адамантова И.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы векторной и растровой графики (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История зарубежного искусства и культуры (лекц. - 08.09, 22.09, 06.10, 20.10)",
+        "teacher": "Махо П.Г.",
+        "time": "18:30-20:00",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История зарубежного искусства и культуры (лекц. - 08.09, 22.09, 06.10, 20.10)",
+        "teacher": "Махо П.Г.",
+        "time": "20:10-21:40",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.3",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Классическая акварель (прак.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

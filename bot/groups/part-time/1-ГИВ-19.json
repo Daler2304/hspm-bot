@@ -1,0 +1,181 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.) Ольховикова Ю.А",
+        "teacher": "",
+        "time": "18:30-20:00",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Ковганко В.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Ковганко В.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Современный русский язык (лекц.)",
+        "teacher": "Балакай А.А.",
+        "time": "8:30-9:55",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современный русский язык (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Краева Л.Б.",
+        "time": "18:30-20:00",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "20:10-21:40",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Фольклор как феномен культуры (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Фольклор как феномен культуры (прак.)",
+        "teacher": "Колосова И.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы теории литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "12:10-13:35",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы теории литературы (прак..)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

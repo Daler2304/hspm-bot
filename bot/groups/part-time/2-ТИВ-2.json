@@ -1,0 +1,202 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Основы печатного дела (лекц.)",
+        "teacher": "Дмитрук В.В.",
+        "time": "18:30-20:00",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "18:30-20:00",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "20:10-21:40",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технологии и методы программирования (лекц.)",
+        "teacher": "Королев В.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технологии и методы программирования (прак. - 1 п.)",
+        "teacher": "Королев В.В.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Голенева О.А.",
+        "auditory": "Д111",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Голенева О.А.",
+        "auditory": "Д111",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Уварова С.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Седунова Е.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (прак.)",
+        "teacher": "Уварова С.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Седунова Е.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Основы печатного дела (прак. - 1 п. - 07.09, 05.10, 02.11, 30.11; 2 п. - 21.09, 19.10, 16.11, 14.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "18:30-20:00",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы печатного дела (прак. - 1 п. - 07.09, 05.10, 02.11, 30.11; 2 п. - 21.09, 19.10, 16.11, 14.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "20:10-21:40",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технологии и методы программирования (прак. - 2 п.)",
+        "teacher": "Королев В.В.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы системного анализа (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "10:05-11:30",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "11:40-13:05",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (л.р. - 1 п. - 12.09, 10.10, 07.11, 05.12; 2 п. - 26.09, 24.10, 21.11, 19.12)",
+        "teacher": "Уварова С.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (л.р. - 1 п. - 12.09, 10.10, 07.11, 05.12; 2 п. - 26.09, 24.10, 21.11, 19.12)",
+        "teacher": "Уварова С.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

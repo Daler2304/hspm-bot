@@ -1,0 +1,321 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "10:00-11:30",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История развития медиаиндустрии (лекц.)",
+        "teacher": "Цесник Е.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История развития медиаиндустрии (лекц.)",
+        "teacher": "Цесник Е.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "8:30-9:55",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "10:05-11:30",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "11:40-13:05",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "13:45-15:10",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Уварова С.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (лекц.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "13:45-15:10",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "15:20-16:45",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Улевич Е.С.",
+        "time": "10:05-11:30",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Улевич Е.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы российской государственности (лекц. - 08.09, 22.09) ",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 08.09, 22.09, 06.10, 20.10, 03.11, 17.11)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "10:05-11:30",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "11:40-13:05",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "13:45-15:10",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Гусейнова Г.Ф.",
+        "time": "15:20-16:45",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Ольховикова Ю.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Балакай А.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в дизайн (лекц.)",
+        "teacher": "Трубникова А.М.",
+        "time": "13:45-15:10",
+        "auditory": "Д331     Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в дизайн (прак.)",
+        "teacher": "Корнева Д.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д331     Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Физика (л.р.)",
+        "teacher": "Уварова С.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (прак.)",
+        "teacher": "Уварова С.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "16:55-18:20",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

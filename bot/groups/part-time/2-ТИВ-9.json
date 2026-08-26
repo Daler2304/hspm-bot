@@ -1,0 +1,174 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы проектной деятельности (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Иванюк Ф.М.",
+        "time": "18:30-20:00",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Иванюк Ф.М.",
+        "time": "20:10-21:40",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Деловые коммуникации и документоведение (лекц.)",
+        "teacher": "Люльева Д.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "История управленческой мысли (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История управленческой мысли (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "18:30-20:00",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "20:10-21:40",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Лярский А.Б.",
+        "time": "18:30-20:00",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Лярский А.Б.",
+        "time": "20:10-21:40",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Деловые коммуникации и документоведение (прак.)",
+        "teacher": "Люльева Д.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Теория организации (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Теория организации (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Организационное поведение (лекц.)",
+        "teacher": "Карпова Е.А.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "15:20-16:45",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Перспектива (лекц.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Кольцова О.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Адамантова И.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Перспектива (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Перспектива (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Основы композиции (прак . - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Основы композиции (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Основы композиции (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Основы композиции (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "16:55-18:20",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы российской государственности (лекц. - 05.09, 19.09)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 05.09, 19.09, 03.10, 17.10, 31.10, 14.11)",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Пластическая анатомия (лекц.)",
+        "teacher": "Рябов О.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1               Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "15:20-16:45",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Адамантова И.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы композиции (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "time": "11:40-13:05",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы композиции (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 2 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 1 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "16:55-18:20",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "1; Живопись (прак. - 1 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Рябов О.Н.",
+        "time": "16:55-18:20",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Основы композиции (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Рябов О.Н.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "2; Основы композиции (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д323",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 2 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Искусство шрифта (прак. - 2 п.)",
+        "teacher": "Петровский Д.И.",
+        "time": "16:55-18:20",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Ломова И.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Ломова И.О.",
+        "time": "16:55-18:20",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Кольцова О.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Рябов О.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д323.1       Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Рябов О.Н.",
+        "time": "16:55-18:20",
+        "auditory": "Д323.1       Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

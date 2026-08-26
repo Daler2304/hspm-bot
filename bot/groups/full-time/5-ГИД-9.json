@@ -1,0 +1,454 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История материальной культуры (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Культурология (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Культурология (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 1 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 1 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композ. изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Графический дизайн (прак.)",
+        "teacher": "Евменова А.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Техника печатной графики (прак. - 2 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Д020; Композиция изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Техника печатной графики (прак. - 2 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Д020; Композиция изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "8:30-9:55",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современная культурная политика РФ (лекц.)",
+        "teacher": "Цесник Е.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современная культурная политика РФ (прак.)",
+        "teacher": "Цесник Е.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История материальной культуры (прак.)",
+        "teacher": "Колосова И.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Культурология (прак.)",
+        "teacher": "Колосова И.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д401",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак. - 2 п.)",
+        "teacher": "Журавлев А.Е.",
+        "auditory": "Д401",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практика илл. книги (прак. - 2 п.)",
+        "teacher": "Лавренко Г.Б.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 1 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак. - 2 п.)",
+        "teacher": "Тютрин А.Ю.",
+        "auditory": "Д401",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композ. изданий (прак. - 1 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Графический дизайн (прак.)",
+        "teacher": "Евменова А.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Техника печатной графики (прак. - 1 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Д020; Композиция изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Техника печатной графики (прак. - 1 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "auditory": "Д328",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Д020; Композиция изданий (прак. - 2 п.)",
+        "teacher": "Фахрутдинов О.Н.",
+        "auditory": "Д237",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Техника печатной графики (прак. - 1 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "Д239                 Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Техника печатной графики (прак. - 2 п.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д239                  Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

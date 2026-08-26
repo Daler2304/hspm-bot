@@ -1,0 +1,258 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Маркетинговые исследования и ситуационный анализ (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Разработка рекламного текста (прак.)",
+        "teacher": "Асташова О.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Разработка рекламного текста (прак.)",
+        "teacher": "Асташова О.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Дизайн в рекламе (лекц.)",
+        "teacher": "Сонина О.Э.",
+        "time": "16:55-18:20",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Организация работы отделов рекламы и связей с общественностью (лекц.)",
+        "teacher": "Леонова Л.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы цифровых коммуникаций (лекц.)",
+        "teacher": "Матвеева М.С.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Интегрированные коммуникации (лекц.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Интегрированные коммуникации (лекц.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Организация работы отделов рекламы и связей с общественностью (прак.)",
+        "teacher": "Леонова Л.А.",
+        "time": "15:20-16:45",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Организация работы отделов рекламы и связей с общественностью (прак.)",
+        "teacher": "Леонова Л.А.",
+        "time": "16:55-18:20",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Ин. язык в профессиональной сфере (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы брендинга (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Правовое и этическое регулирование рекламы и связей с общественностью (лекц.)",
+        "teacher": "Игнатушко И.В.",
+        "time": "13:45-15:10",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Маркетинговые исследования и ситуационный анализ (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Правовое и этическое регулирование рекламы и связей с общественностью (прак.)",
+        "teacher": "Игнатушко И.В.",
+        "time": "16:55-18:20",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы брендинга (прак.)",
+        "teacher": "Шевченко А.С.",
+        "time": "15:20-16:45",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы брендинга (прак.)",
+        "teacher": "Шевченко А.С.",
+        "time": "16:55-18:20",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Разработка рекламного текста (лекц.)",
+        "teacher": "Асташова О.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Маркетинговые исследования и ситуационный анализ (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Интегрированные коммуникации (прак.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Интегрированные коммуникации (прак.)",
+        "teacher": "Дашевская И.Г.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Дизайн в рекламе (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "15:20-16:45",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Дизайн в рекламе (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "16:55-18:20",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "15:20-16:45",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы цифровых коммуникаций (прак.)",
+        "teacher": "Матвеева М.С.",
+        "time": "16:55-18:20",
+        "auditory": "Д126",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Ин. язык в профессиональной сфере (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

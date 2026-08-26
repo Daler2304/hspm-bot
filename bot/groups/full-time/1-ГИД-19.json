@@ -1,0 +1,321 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Основы теории литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Назарова Л.В.",
+        "auditory": "Д301",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История книжного дела (лекц.)",
+        "teacher": "Старковская О.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д210",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История книжного дела (лекц.)",
+        "teacher": "Старковская О.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д210",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Воронова О.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Фольклор как феномен культуры (лекц.)",
+        "teacher": "Колосова И.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц. - 03.09, 17.09)",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 03.09, 17.09, 01.10, 15.10, 29.10, 12.11)",
+        "teacher": "",
+        "time": "16:55-18:20",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Современный русский язык (лекц.)",
+        "teacher": "Мельничук В.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Основы теории литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы теории литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Назарова Л.В.",
+        "auditory": "Д301",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Информационные технологии (прак - 1 п.) Воронова О.Е.",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак - 1 п.) Воронова О.Е.",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История книжного дела (прак. - 09.09, 07.10, 18.11, 16.12)",
+        "teacher": "Старковская О.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д303",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История книжного дела (прак. - 09.09, 07.10, 18.11, 16.12)",
+        "teacher": "Старковская О.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д303",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Краева Л.Б.",
+        "time": "15:20-16:45",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "16:55-18:20",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Воронова О.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Фольклор как феномен культуры (прак.)",
+        "teacher": "Колосова И.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Фольклор как феномен культуры (прак.)",
+        "teacher": "Колосова И.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Дмитриенко О.А.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Информационные технологии (прак - 2 п.) Воронова О.Е.",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак - 2 п.) Воронова О.Е.",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современный русский язык (лекц.)",
+        "teacher": "Мельничук В.А.",
+        "time": "13:45-15:10",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современный русский язык (прак.)",
+        "teacher": "Мельничук В.А.",
+        "time": "15:20-16:45",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Медиаэкономика (лекц.)",
+        "teacher": "Шелонаев С.И.",
+        "time": "13:45-15:10",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Медиаэкономика (прак.)",
+        "teacher": "Шелонаев С.И.",
+        "time": "15:20-16:45",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Язык и стиль современных СМИ (лекц.)",
+        "teacher": "Ингольд В.Г.",
+        "time": "13:45-15:10",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Язык и стиль современных СМИ (прак.)",
+        "teacher": "Ингольд В.Г.",
+        "time": "15:20-16:45",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Ин. язык в профессиональной деятельности (прак.)",
+        "teacher": "Никольская А.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современные региональные СМИ (лекц.)",
+        "teacher": "Ярошецкий С.С.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Фотожурналистика и бильдредактирование (лекц.)",
+        "teacher": "Индутная Т.А.",
+        "time": "10:05-11:30",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Фотожурналистика и бильдредактирование (прак.)",
+        "teacher": "Индутная Т.А.",
+        "time": "11:40-13:05",
+        "auditory": "В512",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Философские проблемы науки и техники (лекц.)",
+        "teacher": "Улевич Е.С.",
+        "time": "13:45-15:10",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Философские проблемы науки и техники (прак.)",
+        "teacher": "Улевич Е.С.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Журналистика как социальный феномен (лекц.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Журналистика как социальный феномен (прак.)",
+        "teacher": "Гринфельд В.А.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Современный российский медиаресурс (лекц.)",
+        "teacher": "Кознова Н.Н.",
+        "time": "10:05-11:30",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современный российский медиаресурс (прак.)",
+        "teacher": "Кознова Н.Н.",
+        "time": "11:40-13:05",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Социальные медиа (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Социальные медиа (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Теория журналистики (лекц.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория журналистики (прак.)",
+        "teacher": "Крамер А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "В520",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Ин. язык в профессиональной деятельности (прак.)",
+        "teacher": "Никольская А.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Современные региональные СМИ (прак.)",
+        "teacher": "Ярошецкий С.С.",
+        "time": "13:45-15:10",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Современные региональные СМИ (прак.)",
+        "teacher": "Ярошецкий С.С.",
+        "time": "15:20-16:45",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

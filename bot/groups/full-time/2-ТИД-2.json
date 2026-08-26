@@ -1,0 +1,328 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "auditory": "Д111",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Информационные процессы и системы (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 1 п.)",
+        "teacher": "Шефер Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Елистратова Е.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Комперная верстка и дизайн (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технологии и методы программирования (прак. - 1 п.) Королев В.В.; (прак. - 2 п.) Нуретдинов Р.И.",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Титова М.А.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 1 п.)",
+        "teacher": "Шефер Е.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 1 п.)",
+        "teacher": "Шефер Е.А.",
+        "time": "13:45-14:40",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Алгоритмы и структуры данных (прак. - 1 п.)",
+        "teacher": "Соловьев В.Н.",
+        "auditory": "Д224",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 2 п.)",
+        "teacher": "Шефер Е.А.",
+        "auditory": "Д332",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 2 п.)",
+        "teacher": "Шефер Е.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы печатного дела (лекц.)",
+        "teacher": "Дмитрук В.В.",
+        "time": "13:15-14:40",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Информационные процессы и системы (прак. - 2 п.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Информационные процессы и системы (прак. - 2 п.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Алгоритмы и структуры данных (лекц.)",
+        "teacher": "Соловьев В.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Титова М.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Алгоритмы и структуры данных (лекц.)",
+        "teacher": "Соловьев В.Н.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "auditory": "Д111",
+        "time": "16:55-18:20",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Информационные процессы и системы (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Комперная верстка и дизайн (прак. - 2 п.)",
+        "teacher": "Шефер Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Елистратова Е.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Технологии и методы программирования (прак. - 1 п.) Королев В.В.; (прак. - 2 п.) Нуретдинов Р.И.",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Титова М.А.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Технологии и методы программирования (лекц.)",
+        "teacher": "Нуретдинов Р.И.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Алгоритмы и структуры данных (прак. - 2 п.)",
+        "teacher": "Соловьев В.Н.",
+        "auditory": "Д224",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные процессы и системы (прак. - 1 п.)",
+        "teacher": "Трясцын А.Ю.",
+        "auditory": "Д332",
+        "time": "15:20-16:45",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные процессы и системы (прак. - 1 п.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "16:55-18:20",
+        "auditory": "Д332",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы печатного дела (прак. - 1 п. - 11.09, 09.10, 06.11, 04.12; 2 п. - 25.09, 23.10, 20.11, 18.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "11:40-13:05",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы печатного дела (прак. - 1 п. - 11.09, 09.10, 06.11, 04.12; 2 п. - 25.09, 23.10, 20.11, 18.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "13:45-15:10",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "13:45-15:10",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

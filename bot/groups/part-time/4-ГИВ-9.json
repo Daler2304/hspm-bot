@@ -1,0 +1,167 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Компьютерная графика (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Композиция изданий (прак.)",
+        "teacher": "Яковлев А.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Живопись (прак.)",
+        "teacher": "Журавлев А.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "18:30-20:00",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак..)",
+        "teacher": "Мельцин М.О.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Правоведение (лекц. - 04.09, 18.09, 02.10, 16.10)",
+        "teacher": "Зарубкина О.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Правоведение (лекц. - 04.09, 18.09, 02.10, 16.10)",
+        "teacher": "Зарубкина О.В.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История отечественного искусства и культуры (лекц.)",
+        "teacher": "Полончук Т.А.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Орлова А.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Декоративно-прикладная графика (прак.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак.)",
+        "teacher": "Тютрин А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д328",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История России (лекц.) ",
+        "teacher": "",
+        "time": "18:30-20:00",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "20:10-21:40",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Методика научных исследований и арт-рынок (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

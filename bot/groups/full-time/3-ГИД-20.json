@@ -1,0 +1,265 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Активные процессы в языке медиасферы (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Активные процессы в языке медиасферы (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Технология редакционно-издательского процесса (лекц.)",
+        "teacher": "Николаюк Н.Г.",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Технология редакционно-издательского процесса (лекц.)",
+        "teacher": "Николаюк Н.Г.",
+        "time": "13:15-14:40",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы художественного перевода (прак.)",
+        "teacher": "Никольская А.С.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Русская литература ХХ века (лекц. - 02.09, 16.09, 30.09, 14.10)",
+        "teacher": "Гордович К.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русская литература ХХ века (лекц. - 02.09, 16.09, 30.09, 14.11)",
+        "teacher": "Гордович К.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Стандарты в книжном деле (лекц.)",
+        "teacher": "Беленькая Т.Л.",
+        "time": "15:20-16:45",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Активные процессы в языке медиасферы (лекц.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Правовые основы издательского дела (лекц.)",
+        "teacher": "Филюгина В.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правовые основы издательского дела (лекц.)",
+        "teacher": "Филюгина В.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Методика редактирования текста (лекц.)",
+        "teacher": "Клименко А.Д.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Методика редактирования текста (лекц.)",
+        "teacher": "Клименко А.Д.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Менеджмент в медиасфере (лекц.)",
+        "teacher": "Мелешкина И.М.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Стандарты в книжном деле (прак.)",
+        "teacher": "Беленькая Т.Л.",
+        "time": "15:20-16:45",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Стандарты в книжном деле (прак.)",
+        "teacher": "Беленькая Т.Л.",
+        "time": "16:55-18:20",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Методика редактирования текста (прак.) Клименко А.Д",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Методика редактирования текста (прак.) Клименко А.Д",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы художественного перевода (прак.)",
+        "teacher": "Никольская А.С.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Менеджмент в медиасфере (прак.)",
+        "teacher": "Мелешкина И.М.",
+        "time": "11:40-13:05",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Менеджмент в медиасфере (прак.)",
+        "teacher": "Мелешкина И.М.",
+        "time": "13:15-14:40",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правовые основы издательского дела (прак. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Филюгина В.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Правовые основы издательского дела (прак. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Филюгина В.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы художественного перевода (прак.)",
+        "teacher": "Никольская А.С.",
+        "time": "10:05-11:30",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русская литература ХХ века (прак.)",
+        "teacher": "Гордович К.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русская литература ХХ века (прак.)",
+        "teacher": "Гордович К.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д103",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "10:00-11:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Технология редакционно-издательского процесса (прак.)",
+        "teacher": "Николаюк Н.Г.",
+        "time": "15:20-16:45",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Технология редакционно-издательского процесса (прак.)",
+        "teacher": "Николаюк Н.Г.",
+        "time": "16:55-18:20",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

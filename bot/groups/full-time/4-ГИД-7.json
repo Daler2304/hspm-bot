@@ -1,0 +1,237 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Консалтинг в рекламе и связях с общественностью (лекц.)",
+        "teacher": "Добрикова А.А.",
+        "time": "11:40-13:05",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Консалтинг в рекламе и связях с общественностью (лекц.)",
+        "teacher": "Добрикова А.А.",
+        "time": "13:15-14:40",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Коммуникационный менеджмент (лекц.)",
+        "teacher": "Сорвина Т.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "SMM в рекламе (лекц.)",
+        "teacher": "Смирнов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "SMM в рекламе (прак.)",
+        "teacher": "Агабалаева М.Р.",
+        "time": "16:55-18:20",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технологии брендинга в медиаиндустрии (прак.)",
+        "teacher": "Алексеев-Апраксин А.М.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технологии брендинга в медиаиндустрии (прак.)",
+        "teacher": "Алексеев-Апраксин А.М.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Организация специальных событий (лекц.)",
+        "teacher": "Корочкова С.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Маркетинг средств массовой информации (лекц.)",
+        "teacher": "Бруев А.А.",
+        "time": "16:55-18:20",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Организация специальных событий (прак. - 1 п.)",
+        "teacher": "Денякина В.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Организация специальных событий (прак. - 1 п.)",
+        "teacher": "Денякина В.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Планирование и организация коммуникационных кампаний (лекц.)",
+        "teacher": "Ларина А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Позиционирование и разработка уникального торгового предложения (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Планирование и организация коммуникационных кампаний (прак.)",
+        "teacher": "Смирнов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Планирование и организация коммуникационных кампаний (прак.)",
+        "teacher": "Смирнов А.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Консалтинг в рекламе и связях с общественностью (прак.)",
+        "teacher": "Добрикова А.А.",
+        "time": "10:05-11:30",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Консалтинг в рекламе и связях с общественностью (прак.)",
+        "teacher": "Добрикова А.А.",
+        "time": "11:40-13:05",
+        "auditory": "В227",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Коммуникационный менеджмент (прак.)",
+        "teacher": "Сорвина Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Коммуникационный менеджмент (прак.)",
+        "teacher": "Сорвина Т.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Организация специальных событий (прак. - 2 п.)",
+        "teacher": "Денякина В.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Организация специальных событий (прак. - 2 п.)",
+        "teacher": "Денякина В.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Маркетинг средств массовой информации (прак.)",
+        "teacher": "Бруев А.А.",
+        "time": "15:20-16:45",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Маркетинг средств массовой информации (прак.)",
+        "teacher": "Бруев А.А.",
+        "time": "16:55-18:20",
+        "auditory": "202",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Позиционирование и разработка уникального торгового предложения (прак.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "13:45-15:10",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Технологии брендинга в медиаиндустрии (лекц.)",
+        "teacher": "Алексеев-Апраксин А.М.",
+        "time": "15:20-16:45",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

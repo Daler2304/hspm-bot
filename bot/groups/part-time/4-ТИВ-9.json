@@ -1,0 +1,174 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Основы видео- и аудиомонтажа (лекц.)",
+        "teacher": "Головко А.В.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы видео- и аудиомонтажа (прак.)",
+        "teacher": "Головко А.В.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности (прак.)",
+        "teacher": "Михаилиди А.М.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Управление процессом формирования медиабренда (лекц.)",
+        "teacher": "Воронцова О.Ж.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Управление интеллектуальной собственностью в медиабизнесе (лекц.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "18:30-20:00",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление интеллектуальной собственностью в медиабизнесе (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "20:10-21:40",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Логистика (лекц.)",
+        "teacher": "Дорогин А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Логистика (прак.)",
+        "teacher": "Дорогин А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Управление процессом формирования медиабренда (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "20:10-21:40",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Маркетинг (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Маркетинг (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Бизнес-планирование (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "18:30-20:00",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Бизнес-планирование (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "20:10-21:40",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Экономика и управление машиностроительным производством (прак.)",
+        "teacher": "Лаврова Н.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Электротехника и электроника (лекц.)",
+        "teacher": "Данилов С.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Электротехника и электроника (л.р.)",
+        "teacher": "Данилов С.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика и управление машиностроительным производством (прак.)",
+        "teacher": "Лаврова Н.С.",
+        "time": "16:55-18:20",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Математические основы теории систем (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математические основы теории систем (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Перевод научно-техн. информации в области принтмедиа (прак.)",
+        "teacher": "Басенко Г.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Основы компьютерного проектирования (лекц.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "10:05-11:30",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Детали машин (лекц.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Метрология, стандартизация и сертификация (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Метрология, стандартизация и сертификация (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Защита интеллектуальной собственности и патентоведение (лекц.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "10:05-11:30",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Защита интеллектуальной собственности и патентоведение (лекц.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Экономика и управление машиностроительным производством (лекц.)",
+        "teacher": "Лаврова Н.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Электротехника и электроника (лекц.)",
+        "teacher": "Данилов С.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Электротехника и электроника (л.р.)",
+        "teacher": "Данилов С.Н.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика и управление машиностроительным производством (лекц.)",
+        "teacher": "Лаврова Н.С.",
+        "time": "16:55-18:20",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы компьютерного проектирования (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы компьютерного проектирования (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Перевод научно-техн. информации в области принтмедиа (прак.)",
+        "teacher": "Басенко Г.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Математические основы теории систем (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Детали машин (прак.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Детали машин (прак.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Метрология, стандартизация и сертификация (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Метрология, стандартизация и сертификация (л.р.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Защита интеллектуальной собственности и патентоведение (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "10:05-11:30",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Защита интеллектуальной собственности и патентоведение (прак.)",
+        "teacher": "Багров Ю.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

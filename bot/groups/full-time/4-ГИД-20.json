@@ -1,0 +1,251 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Дизайн книги (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "13:45-15:10",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Дизайн книги (прак.)",
+        "teacher": "Сонина О.Э.",
+        "time": "15:20-16:45",
+        "auditory": "Д237",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка аудиокниг (лекц.)",
+        "teacher": "Вилков М.И.",
+        "time": "16:55-18:20",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Философия (лекц.)",
+        "teacher": "Кардинская С.В.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Философия (лекц.)",
+        "teacher": "Кардинская С.В.",
+        "time": "13:15-14:40",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Управление издательским проектом (лекц.)",
+        "teacher": "Бояркина П.В.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Управление издательским проектом (лекц.)",
+        "teacher": "Бояркина П.В.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Дизайн книги (лекц.)",
+        "teacher": "Сонина О.Э.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Маркетинг в медиасфере (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Интегрированные коммуникации в издательском деле (лекц.)",
+        "teacher": "Аверина Н.В.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Редакторская подготовка изданий (лекц.)",
+        "teacher": "Вилков М.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка изданий (лекц.)",
+        "teacher": "Вилков М.И.",
+        "time": "13:15-14:40",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Редакторская подготовка изданий (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка изданий (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Маркетинг в медиасфере (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "8:30-9:55",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Маркетинг в медиасфере (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "10:05-11:30",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Редакторская подготовка изданий для детей (лекц.)",
+        "teacher": "Максимова Н.И.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Редакторская подготовка изданий для детей (лекц.)",
+        "teacher": "Максимова Н.И.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Управление издательским проектом (прак.)",
+        "teacher": "Бояркина П.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление издательским проектом (прак.)",
+        "teacher": "Бояркина П.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Интегрированные коммуникации в издательском деле (прак.)",
+        "teacher": "Аверина Н.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Интегрированные коммуникации в издательском деле (прак.)",
+        "teacher": "Аверина Н.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Философия (прак.)",
+        "teacher": "Кардинская С.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Философия (прак.)",
+        "teacher": "Кардинская С.В.",
+        "time": "13:15-14:40",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Редакторская подготовка изданий для детей (прак.)",
+        "teacher": "Максимова Н.И.",
+        "time": "15:20-16:45",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Редакторская подготовка изданий для детей (прак.)",
+        "teacher": "Максимова Н.И.",
+        "time": "16:55-18:20",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Редакторская подготовка аудиокниг (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Редакторская подготовка аудиокниг (прак.)",
+        "teacher": "Вилков М.И.",
+        "time": "13:15-14:40",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

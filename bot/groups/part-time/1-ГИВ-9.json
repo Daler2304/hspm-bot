@@ -1,0 +1,174 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Перспектива (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы композиции (прак.)",
+        "teacher": "Кобяк А.Ю.",
+        "time": "20:10-21:40",
+        "auditory": "Д239, Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Искусстро шрифта (прак.)",
+        "teacher": "Петровский Д.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.2",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Адамантова И.В.",
+        "time": "18:30-20:00",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Адамантова И.В.",
+        "time": "20:10-21:40",
+        "auditory": "Д234",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Живопись (прак.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Живопись (прак.)",
+        "teacher": "Мыслицкий В.С.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Пластическая анатомия (прак.)",
+        "teacher": "Рябов О.Н.",
+        "time": "13:45-15:10",
+        "auditory": "Д323.1  Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Рисунок (прак.)",
+        "teacher": "Симонова А.И.",
+        "time": "18:30-20:00",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Рисунок (прак.)",
+        "teacher": "Симонова А.И.",
+        "time": "20:10-21:40",
+        "auditory": "Д323.1",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "18:30-20:00",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Мхитарян Г.Т.",
+        "time": "20:10-21:40",
+        "auditory": "Д309",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Ломова И.О.",
+        "time": "18:30-20:00",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак..)",
+        "teacher": "Ломова И.О.",
+        "time": "20:10-21:40",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

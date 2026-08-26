@@ -1,0 +1,188 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Тележурналистика (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Конфессиональные СМИ (лекц.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "18:30-20:00",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Конфессиональные СМИ (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "20:10-21:40",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Производственная практика (вторая проф.-творч. практика (прак.)",
+        "teacher": "Сафронова С.С.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Психология журналистики (лекц.)",
+        "teacher": "Васильева М.Г.",
+        "time": "18:30-20:00",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Психология журналистики (прак.)",
+        "teacher": "Васильева М.Г.",
+        "time": "20:10-21:40",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Корпоративные медиа (лекц.)",
+        "teacher": "Колобов А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Корпоративные медиа (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Правовые основы журналистики (лекц.)",
+        "teacher": "Карпов Д.Б.",
+        "time": "11:40-13:05",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Правовые основы журналистики (прак.)",
+        "teacher": "Карпов Д.Б.",
+        "time": "13:15-14:40",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Тележурналистика (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Тележурналистика (прак.)",
+        "teacher": "Колобов А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В449",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Теория массовой коммуникации (лекц.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "18:30-20:00",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория массовой коммуникации (прак.)",
+        "teacher": "Цуканов Е.А.",
+        "time": "20:10-21:40",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Деловая журналистика (лекц.)",
+        "teacher": "Ярошецкий С.С.",
+        "time": "18:30-20:00",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Деловая журналистика (прак.)",
+        "teacher": "Ярошецкий С.С.",
+        "time": "20:10-21:40",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Интернет-журналистика (лекц.)",
+        "teacher": "Якунин А.В.",
+        "time": "18:30-20:00",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Интернет-журналистика (прак.)",
+        "teacher": "Якунин А.В.",
+        "time": "20:10-21:40",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

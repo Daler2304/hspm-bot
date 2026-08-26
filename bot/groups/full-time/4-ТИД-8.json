@@ -1,0 +1,265 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Схемотехника (лекц.)",
+        "teacher": "Данилов С.Н.",
+        "time": "10:05-11:30",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Схемотехника (л.р.)",
+        "teacher": "Данилов С.Н.",
+        "time": "11:40-13:05",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Оборудование и технология печати (лекц.)",
+        "teacher": "Блоков М.П.",
+        "time": "8:30-9:55",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Оборудование и технология печати (лекц.)",
+        "teacher": "Блоков М.П.",
+        "time": "10:05-11:30",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Элементы и устройства автоматики (лекц.)",
+        "teacher": "Блоков М.П.",
+        "time": "11:40-13:05",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Элементы и устройства автоматики (лекц.)",
+        "teacher": "Блоков М.П.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Управление техническими системами (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Управление техническими системами (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "11:40-13:05",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Основы проектирования (лекц.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектирования (лекц.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы управления цветом в принтмедиасистемах (лекц.)",
+        "teacher": "Гнатюк С.П.",
+        "time": "11:40-13:05",
+        "auditory": "В202",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы управления цветом в принтмедиасистемах (прак.)",
+        "teacher": "Гнатюк С.П.",
+        "time": "13:45-15:10",
+        "auditory": "В202",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы надежности машин (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы надежности машин (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы технологии машиностроения (лекц.)",
+        "teacher": "Раджабова Г.М.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы технологии машиностроения (лекц.)",
+        "teacher": "Раджабова Г.М.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Схемотехника (лекц.)",
+        "teacher": "Данилов С.Н.",
+        "time": "10:05-11:30",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Схемотехника (л.р.)",
+        "teacher": "Данилов С.Н.",
+        "time": "11:40-13:05",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Оборудование и технология печати (л.р.)",
+        "teacher": "Блоков М.П.",
+        "time": "8:30-9:55",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление техническими системами (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Управление техническими системами (лекц.)",
+        "teacher": "Степанов П.Е.",
+        "time": "11:40-13:05",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Элементы и устройства автоматики (прак.)",
+        "teacher": "Блоков М.П.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Основы проектирования (прак.)",
+        "teacher": "Гунченко Л.И.",
+        "time": "10:05-11:30",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Оборудование и технология печати (прак.)",
+        "teacher": "Блоков М.П.",
+        "time": "11:40-13:05",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Оборудование и технология печати (прак.)",
+        "teacher": "Блоков М.П.",
+        "time": "13:45-15:10",
+        "auditory": "Д020",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Основы управления цветом в принтмедиасистемах (лекц.)",
+        "teacher": "Гнатюк С.П.",
+        "time": "11:40-13:05",
+        "auditory": "В202",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы управления цветом в принтмедиасистемах (прак.)",
+        "teacher": "Гнатюк С.П.",
+        "time": "13:45-15:10",
+        "auditory": "В202",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы управления цветом в принтмедиасистемах (л.р.)",
+        "teacher": "Гнатюк С.П.",
+        "time": "11:40-13:05",
+        "auditory": "В202",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы надежности машин (прак.)",
+        "teacher": "Степанов П.Е.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы технологии машиностроения (прак.)",
+        "teacher": "Раджабова Г.М.",
+        "time": "13:45-15:10",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы технологии машиностроения (прак.)",
+        "teacher": "Раджабова Г.М.",
+        "time": "15:20-16:45",
+        "auditory": "Д117",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

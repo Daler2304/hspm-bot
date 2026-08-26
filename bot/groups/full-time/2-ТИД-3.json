@@ -1,0 +1,286 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Никольская А.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Информационные процессы и системы (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Кручинина А.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Настольные издательские системы (лекц.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Настольные издательские системы (прак.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технологии и методы программирования (прак.)",
+        "teacher": "Королев В.В.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные процессы и системы (прак.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные процессы и системы (прак.)",
+        "teacher": "Трясцын А.Ю.",
+        "time": "15:20-16:45",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Алгоритмы и структуры данных (прак.)",
+        "teacher": "Соловьев В.Н.",
+        "time": "16:55-18:20",
+        "auditory": "Д224",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы печатного дела (лекц.)",
+        "teacher": "Дмитрук В.В.",
+        "time": "11:40-13:05",
+        "auditory": "В400",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Алгоритмы и структуры данных (лекц.)",
+        "teacher": "Соловьев В.Н.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Алгоритмы и структуры данных (лекц.)",
+        "teacher": "Соловьев В.Н.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Никольская А.С.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Информационные процессы и системы (лекц.)",
+        "teacher": "Шефер Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Иностранный язык (прак. - 2 п.)",
+        "teacher": "Кручинина А.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Введение в печатное дело (прак. - 1 п. - 08.09, 06.10, 03.11, 01.12; 2 п. -  22.09, 20.10, 17.11, 15.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "15:20-16:45",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Введение в печатное дело (прак. - 1 п. - 08.09, 06.10, 03.11, 01.12; 2 п. -  22.09, 20.10, 17.11, 15.12)",
+        "teacher": "Дмитрук В.В.",
+        "time": "16:55-18:20",
+        "auditory": "В228",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Технологии и методы программирования (прак.)",
+        "teacher": "Королев В.В.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Шекихачева Н.И.",
+        "time": "13:45-15:10",
+        "auditory": "Д107",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Технологии и методы программирования (лекц.)",
+        "teacher": "Нуретдинов Р.И.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Настольные издательские системы (прак.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Настольные издательские системы (прак.)",
+        "teacher": "Макарова Н.Е.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Тимофеева Е.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Тимофеева Е.А.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Учебная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Тимофеева Е.А.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Басенко Г.В.",
+        "auditory": "ДО; (прак. - 2 п.) Иванюк Ф.М., Д103",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Басенко Г.В.",
+        "auditory": "ДО; (прак. - 2 п.) Иванюк Ф.М., Д103",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Потолокова М.О.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы проектной деятельности (прак.)",
+        "teacher": "Потолокова М.О.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История зарубежной литературы (лекц.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "18:30-20:00",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной литературы (прак.)",
+        "teacher": "Лейбель Е.В.",
+        "time": "20:10-21:40",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Организационное поведение (лекц.)",
+        "teacher": "Люльева Д.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Аналитическая журналистика (лекц.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "18:30-20:00",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Аналитическая журналистика (прак.)",
+        "teacher": "Иванян Р.Г.",
+        "time": "20:10-21:40",
+        "auditory": "В515",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Журналистика печатных СМИ (лекц.)",
+        "teacher": "Шелонаев С.И.",
+        "time": "18:30-20:00",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "История зарубежной журналистики (лекц.)",
+        "teacher": "Булычев Г.И.",
+        "time": "18:30-20:00",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История зарубежной журналистики (прак.)",
+        "teacher": "Булычев Г.И.",
+        "time": "20:10-21:40",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Журналистика печатных СМИ (прак. - 1 п.)",
+        "teacher": "Булычев Г.И.",
+        "time": "18:30-20:00",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Журналистика печатных СМИ (прак. - 2 п.)",
+        "teacher": "Булычев Г.И.",
+        "time": "20:10-21:40",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Дживан В.А.",
+        "time": "18:30-20:00",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности (лекц.)",
+        "teacher": "Дживан В.А.",
+        "time": "20:10-21:40",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Web-программирование (прак. - 2 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-программирование (прак. - 2 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-программирование (прак. - 1 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Спецглавы информатики (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Производственная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Горина Е.В.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Производственная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Горина Е.В.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Производственная практика (технологическая (проектно-технологическая) практика) (прак.)",
+        "teacher": "Горина Е.В.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Спецглавы информатики (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Спецглавы информатики (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Базы данных (лекц.)",
+        "teacher": "Плонский В.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Анимационный дизайн (лекц.)",
+        "teacher": "Головко А.В.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Спецглавы информатики (лекц.)",
+        "teacher": "Горина Е.В.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технический перевод (прак.)",
+        "teacher": "Назарова Л.В.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Базы данных (прак. - 2 п.)",
+        "teacher": "Плонский В.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "auditory": "ДО; Базы данных (прак. - 2 п.) Плонский В.Ю., В444",
+        "time": "11:40-13:05",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Web-дизайн (прак. - 1 п.)",
+        "teacher": "Кокорева А.Д.",
+        "time": "11:40-13:05",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-дизайн (прак. - 1 п.)",
+        "teacher": "Кокорева А.Д.",
+        "time": "13:15-14:40",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-дизайн (прак. - 2 п.)",
+        "teacher": "Кокорева А.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-дизайн (прак. - 2 п.)",
+        "teacher": "Кокорева А.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Web-программирование (прак. - 1 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-программирование (прак. - 1 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Web-программирование (прак. - 2 п.)",
+        "teacher": "Пасечник П.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Спецглавы информатики (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "16:55-18:20",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Спецглавы информатики (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "auditory": "ДО; Анимационный дизайн (прак. - 1 п.) Головко А.В., В444",
+        "time": "10:05-11:30",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Анимационный дизайн (прак. - 1 п.)",
+        "teacher": "Головко А.В.",
+        "time": "11:40-13:05",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Анимационный дизайн (прак. - 2 п.)",
+        "teacher": "Головко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Анимационный дизайн (прак. - 2 п.)",
+        "teacher": "Головко А.В.",
+        "time": "15:20-16:45",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Базы данных (прак. - 1 п.)",
+        "teacher": "Плонский В.Ю.",
+        "time": "8:30-9:55",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Базы данных (прак. - 1 п.)",
+        "teacher": "Плонский В.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "В511",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Анимационный дизайн (прак. - 1 п. - 09.09, 07.10, 04.11, 02.12; 2 п. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Головко А.В.",
+        "time": "11:40-13:05",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Анимационный дизайн (прак. - 1 п. - 09.09, 07.10, 04.11, 02.12; 2 п. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Головко А.В.",
+        "time": "13:45-15:10",
+        "auditory": "В444",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Спецглавы информатики (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Web-дизайн (лекц.)",
+        "teacher": "Кокорева А.Д.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (лекц.)",
+        "teacher": "Дроздова Е.Н.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Технический перевод (прак.)",
+        "teacher": "Назарова Л.В.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Web-программирование (лекц.)",
+        "teacher": "Пасечник П.А.",
+        "time": "8:30-9:55",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "3D-моделирование и анимация (лекц.)",
+        "teacher": "Дроздова Е.Н.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 1 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Мультимедийные технологии в дизайне (прак. - 2 п.)",
+        "teacher": "Вербовский В.П.",
+        "time": "15:20-16:45",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "3D-моделирование и анимация (прак.)",
+        "teacher": "Гавенко Н.С.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "3D-моделирование и анимация (прак.)",
+        "teacher": "Гавенко Н.С.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "14:30-16:00",
+        "auditory": "М, д26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

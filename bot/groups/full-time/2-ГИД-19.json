@@ -1,0 +1,293 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Организационное поведение (лекц.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Никольская А.С.",
+        "auditory": "Д104",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История русской литературы (лекц.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Экономика (лекц.) Рыжих Л.В",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (лекц.) Рыжих Л.В",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Общее книговедение (лекц.)",
+        "teacher": "Старковская О.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы редактирования (лекц.)",
+        "teacher": "Романова А.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (лекц.)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "10:05-11:30",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Основы теории текста (лекц.)",
+        "teacher": "Клименко А.Д.",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы теории текста (прак.)",
+        "teacher": "Клименко А.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практическая и функциональная стилистика (лекц.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практическая и функциональная стилистика (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "11:30-13:00",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (прак. - 18.09, 16.10, 13.11, 11.12)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "13:45-15:10",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 1 (прак. - 18.09, 16.10, 13.11, 11.12)",
+        "teacher": "Самусенко Ю.В.",
+        "time": "15:20-16:45",
+        "auditory": "В572",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Организационное поведение (прак.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Никольская А.С.",
+        "auditory": "Д104",
+        "time": "13:45-15:10",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "15:20-16:45",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История русской литературы (прак.)",
+        "teacher": "Кузьмина М.Д.",
+        "time": "16:55-18:20",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Экономика (прак.)",
+        "teacher": "Рыжих Л.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы редактирования (прак.) Романова А.В",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы редактирования (прак.) Романова А.В",
+        "teacher": "",
+        "time": "16:55-18:20",
+        "auditory": "Д009",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практикум по физической культуре и спорту, (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Кантор В.Е.",
+        "time": "15:20-16:45",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектной деятельности (прак.)",
+        "teacher": "Кантор В.Е.",
+        "time": "16:55-18:20",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Практическая и функциональная стилистика (прак.)",
+        "teacher": "Дмитриева Е.Е.",
+        "time": "10:05-11:30",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Общее книговедение (прак.)",
+        "teacher": "Старковская О.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Общее книговедение (прак.)",
+        "teacher": "Старковская О.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Безопасность жизнедеятельности, часть 2 (лекц.)",
+        "teacher": "Орлова А.О.",
+        "time": "11:40-13:05",
+        "auditory": "ДО",
+        "location": null
+      },
+      {
+        "subject": "Безопасность жизнедеятельности, часть 2 (прак.) Орлова А.О",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "ДО",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

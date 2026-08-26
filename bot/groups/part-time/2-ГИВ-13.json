@@ -1,0 +1,188 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Теория и практика массмедиа (прак.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д008",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Теория и практика рекламы (лекц.)",
+        "teacher": "Богданова Р.Ю.",
+        "time": "18:30-20:00",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Основы проектной деятельности (лекц.)",
+        "teacher": "Лаврова Н.А.",
+        "time": "18:30-20:00",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Основы теории PR-текста (лекц. - 05.09, 03.10, 31.10, 28.11) Назанян К.Г., ДО; (прак. - 19.09, 17.10, 14.11, 12.12) Назанян К.Г.",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы теории PR-текста (лекц. - 05.09, 03.10, 31.10, 28.11) Назанян К.Г., ДО; (прак. - 19.09, 17.10, 14.11, 12.12) Назанян К.Г.",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Теория и практика массмедиа (лекц.)",
+        "teacher": "Горбунова Л.А.",
+        "time": "18:30-20:00",
+        "auditory": "Д116",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "auditory": "Д104",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак. - 1 п.)",
+        "teacher": "Ольховикова Ю.А.",
+        "auditory": "Д104",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Основы проектной деятельности (прак. - 09.09, 07.10, 04.11, 02.12)",
+        "teacher": "Лаврова Н.А.",
+        "auditory": "В203",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория и практика рекламы (прак. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Богданова Р.Ю.",
+        "auditory": "Д209",
+        "time": "18:30-20:00",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы проектной деятельности (прак. - 09.09, 07.10, 04.11, 02.12)",
+        "teacher": "Лаврова Н.А.",
+        "auditory": "В203",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Теория и практика рекламы (прак. - 23.09, 21.10, 18.11, 16.12)",
+        "teacher": "Богданова Р.Ю.",
+        "auditory": "Д209",
+        "time": "20:10-21:40",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Программное обеспечение рекламы и связей с общественностью (прак.)",
+        "teacher": "Трубникова А.М.",
+        "time": "18:30-20:00",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Программное обеспечение рекламы и связей с общественностью (прак.)",
+        "teacher": "Трубникова А.М.",
+        "time": "20:10-21:40",
+        "auditory": "Д331",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "18:30-20:00",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "20:10-21:40",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История России",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

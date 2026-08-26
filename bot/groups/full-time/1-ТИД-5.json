@@ -1,0 +1,279 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "11:30-13:00",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Балакай А.А.",
+        "time": "13:45-15:10",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Инженерная графика (лекц.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "8:30-9:55",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (лекц.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Инженерная графика (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "8:30-9:55",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Инженерная графика (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "10:05-11:30",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Ломова И.О.",
+        "time": "12:10-13:35",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Ломова И.О.",
+        "time": "13:45-15:10",
+        "auditory": "В201",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Химия (лекц.)",
+        "teacher": "Витухновская С.И.",
+        "time": "10:05-11:30",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Химия (лекц.)",
+        "teacher": "Витухновская С.И.",
+        "time": "11:40-13:05",
+        "auditory": "Д227",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "Физика (прак.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (л.р.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "11:40-13:05",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "8:30-9:55",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Балакай А.А.",
+        "time": "10:05-11:30",
+        "auditory": "Д120",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Иностранный язык (прак.)",
+        "teacher": "Киселева З.А.",
+        "time": "11:40-13:05",
+        "auditory": "Д104",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Физика (лекц.)",
+        "teacher": "Савельева М.Ю.",
+        "time": "13:45-15:10",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Инженерная графика (прак.)",
+        "teacher": "Швиголь Т.Г.",
+        "time": "8:30-9:55",
+        "auditory": "202",
+        "location": null
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "10:05-11:30",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Математика (прак.)",
+        "teacher": "Плотникова Е.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д239",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "8:30-9:55",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак.)",
+        "teacher": "Пышкина Н.Ю.",
+        "time": "10:05-11:30",
+        "auditory": "Д029",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практикум по физ. культ. и спорту (прак.)",
+        "teacher": "Галашевская Т.А.",
+        "time": "13:00-14:30",
+        "auditory": "М, д.26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Химия (л.р.)",
+        "teacher": "Витухновская С.И.",
+        "time": "10:05-11:30",
+        "auditory": "БМ507",
+        "location": null
+      },
+      {
+        "subject": "Химия (л.р.)",
+        "teacher": "Витухновская С.И.",
+        "time": "11:40-13:05",
+        "auditory": "БМ507",
+        "location": null
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "Химия (л.р. - 12.09, 10.10, 07.11, 05.12)",
+        "teacher": "Витухновская И.И.",
+        "time": "10:05-11:30",
+        "auditory": "БМ507",
+        "location": null
+      },
+      {
+        "subject": "Химия (л.р. - 12.09, 10.10, 07.11, 05.12)",
+        "teacher": "Витухновская И.И.",
+        "time": "11:40-13:05",
+        "auditory": "БМ507",
+        "location": null
+      },
+      {
+        "subject": "Основы российской государственности (лекц. - 12.09, 26.09)",
+        "teacher": "",
+        "time": "15:20-16:45",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 12.09, 26.09, 10.10, 24.10, 07.11, 21.11)",
+        "teacher": "",
+        "time": "16:55-18:20",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}

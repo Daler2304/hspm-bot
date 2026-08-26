@@ -1,0 +1,314 @@
+{
+  "0": {
+    "понедельник": [
+      {
+        "subject": "История рекламы и связей с общественностью (лекц.)",
+        "teacher": "Кардинская С.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (лекц.)",
+        "teacher": "Цуканова И.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Основы российской государственности (прак.)",
+        "teacher": "Цуканова И.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в коммуникационные специальности (лекц.)",
+        "teacher": "Смирнов А.В.",
+        "time": "16:55-18:20",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Информационные технологии (прак. - 2 п.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак. - 2 п.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "11:40-13:05",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Голенева О.А, Д120; (прак.",
+        "auditory": "Цветкова Е.Г., Д111",
+        "time": "13:45-15:10",
+        "location": null
+      },
+      {
+        "subject": "Введение в коммуникационные специальности (лекц.)",
+        "teacher": "Смирнов А.В.",
+        "time": "15:20-16:45",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "Мельцин М.О.",
+        "time": "16:55-18:20",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Медиаиндустрия в гражданском обществе и массовая культура (прак.)",
+        "teacher": "Краева Л.Б.",
+        "time": "11:40-13:05",
+        "auditory": "В516",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Кузнецова Е.Б.",
+        "time": "13:45-15:10",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Русский язык и культура речи (прак.)",
+        "teacher": "Кузнецова Е.Б.",
+        "time": "15:20-16:45",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Медиаиндустрия в гражданском обществе и массовая культура (лекц.)",
+        "teacher": "Корочкова С.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "Введение в коммуникационные специальности (прак.)",
+        "teacher": "Ларина А.В.",
+        "time": "11:40-13:05",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Введение в коммуникационные специальности (прак.)",
+        "teacher": "Ларина А.В.",
+        "time": "13:45-15:10",
+        "auditory": "Д209",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (лекц.)",
+        "teacher": "Полончук Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (лекц.)",
+        "teacher": "Полончук Т.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д127",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (лекц.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  },
+  "1": {
+    "понедельник": [
+      {
+        "subject": "История рекламы и связей с общественностью (лекц.)",
+        "teacher": "Кардинская С.В.",
+        "time": "11:40-13:05",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "Русский язык и культура речи (лекц.)",
+        "teacher": "Кузнецова Е.Б.",
+        "time": "13:45-15:10",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "вторник": [
+      {
+        "subject": "Ин. язык (прак. - 1 п.)",
+        "teacher": "Голенева О.А, Д120; (прак.",
+        "auditory": "Цветкова Е.Г., Д111",
+        "time": "13:45-15:10",
+        "location": null
+      },
+      {
+        "subject": "История литературы и искусства (прак.)",
+        "teacher": "Полончук Т.А.",
+        "time": "15:20-16:45",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История литературы и искусства (прак.)",
+        "teacher": "Полончук Т.А.",
+        "time": "16:55-18:20",
+        "auditory": "Д010",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "среда": [
+      {
+        "subject": "Информационные технологии (прак. - 1 п.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "11:40-13:05",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Информационные технологии (прак. - 1 п.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "13:15-14:40",
+        "auditory": "Д128",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "15:20-16:45",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "Мельцин М.О.",
+        "time": "16:55-18:20",
+        "auditory": "Д221",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      }
+    ],
+    "четверг": [
+      {
+        "subject": "Информационные технологии (лекц.)",
+        "teacher": "Пигичка Ю.Л.",
+        "time": "10:05-11:30",
+        "auditory": "Д308",
+        "location": "https://yandex.ru/maps/-/CLfXzM6J"
+      },
+      {
+        "subject": "Практикум по физической культуре и спорту (прак.)",
+        "teacher": "Васильева И.Г.",
+        "time": "13:00-14:30",
+        "auditory": "М26",
+        "location": "https://yandex.ru/maps/-/CLfXvPPk"
+      }
+    ],
+    "пятница": [
+      {
+        "subject": "История рекламы и связей с общественностью (прак.)",
+        "teacher": "Кардинская С.В.",
+        "time": "15:20-16:45",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      },
+      {
+        "subject": "История рекламы и связей с общественностью (прак.)",
+        "teacher": "Кардинская С.В.",
+        "time": "16:55-18:20",
+        "auditory": "В203",
+        "location": "https://yandex.ru/maps/-/CLfXv-P5"
+      }
+    ],
+    "суббота": [
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "8:30-9:55",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "История России (прак.)",
+        "teacher": "",
+        "time": "10:05-11:30",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (лекц. - 12.09, 26.09)",
+        "teacher": "",
+        "time": "11:40-13:05",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      },
+      {
+        "subject": "Основы российской государственности (прак. - 12.09, 26.09, 10.10, 24.10, 07.11, 21.11)",
+        "teacher": "",
+        "time": "13:45-15:10",
+        "auditory": "ДОТ",
+        "location": "https://lms.sutd.ru/"
+      }
+    ],
+    "воскресенье": [
+      {
+        "subject": "Нет занятий",
+        "teacher": "---",
+        "time": "---",
+        "auditory": "---",
+        "location": ""
+      }
+    ]
+  }
+}
