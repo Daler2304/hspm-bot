@@ -3,12 +3,12 @@
 # Built-in modules
 import asyncio
 import logging
-import sys
-import signal
 import os
-from typing import Optional
+import signal
+import sys
 from datetime import date
 from html import escape
+from typing import Optional
 from urllib.parse import urlparse
 
 # Config - ИСПОЛЬЗОВАНИЕ ENVIRONMENT VARIABLES
@@ -26,51 +26,51 @@ if not REDIS_URL:
     raise ValueError("REDIS_URL not found in environment variables")
 
 # Database
-from db.pool import init_pool, close_pool
-from db.queries import update_last_notify_date, get_allowed_notify_user
-
-# AsyncIOScheduler
-from apscheduler.schedulers.asyncio import AsyncIOScheduler
-from apscheduler.triggers.cron import CronTrigger
-
 # Aiogram
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
-# Handlers
-from handlers.commands.start import router as start_router
-from handlers.text import router as text_router
-from handlers.start_callback import router as start_callback_router
-from handlers.admin_commands.timetable_parsing import router as timetable_parsing_router
-from handlers.report import router as report_router
-from handlers.commands.info import router as info_router
-from handlers.commands.statistic import router as statistic_router
-from handlers.timetable_callback import router as timetable_router
-from handlers.profile_callback import router as profile_router
+# FSM
+from aiogram.fsm.storage.redis import RedisStorage
+
+# AsyncIOScheduler
+from apscheduler.schedulers.asyncio import AsyncIOScheduler
+from apscheduler.triggers.cron import CronTrigger
+from db.pool import close_pool, init_pool
+from db.queries import get_allowed_notify_user, update_last_notify_date
 from handlers.admin_commands.admin import router as admin_router
 from handlers.admin_commands.mailing_to_user import router as mailing_to_user_router
-from handlers.timetable import get_timetable
-from handlers.bot_blocked_by_user import router as blocked_by_user_router
-from handlers.agreement_callback import router as agreement_callback_router
+from handlers.admin_commands.timetable_parsing import router as timetable_parsing_router
+from handlers.admin_commands.withdrawal_callbacks import (
+    router as withdrawal_callbacks_router,
+)
+from handlers.admin_commands.withdrawal_open import router as withdrawal_open_router
 
 # Admin withdrawals
 from handlers.admin_commands.withdrawals import router as withdrawals_router
-from handlers.admin_commands.withdrawal_open import router as withdrawal_open_router
-from handlers.admin_commands.withdrawal_callbacks import router as withdrawal_callbacks_router
+from handlers.agreement_callback import router as agreement_callback_router
+from handlers.bot_blocked_by_user import router as blocked_by_user_router
+from handlers.commands.info import router as info_router
+
+# Handlers
+from handlers.commands.start import router as start_router
+from handlers.commands.statistic import router as statistic_router
+from handlers.profile_callback import router as profile_router
+from handlers.report import router as report_router
+from handlers.start_callback import router as start_callback_router
+from handlers.text import router as text_router
+from handlers.timetable import get_timetable
+from handlers.timetable_callback import router as timetable_router
+
+#Keyboard
+from keyboard.timetable import timetable_keyboard
+from middleware.agreement import AgreementMiddleware
 
 # Middleware
 from middleware.group_check import GroupCheckMiddleware
 from middleware.is_blocked import BlockedMiddleware
 from middleware.last_activity import LastActivityMiddleware
-from middleware.agreement import AgreementMiddleware
-
-# FSM
-from aiogram.fsm.storage.redis import RedisStorage
-
-#Keyboard
-from keyboard.timetable import timetable_keyboard
-
 
 # ================== UTILITIES ==================
 
