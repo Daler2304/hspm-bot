@@ -1,17 +1,12 @@
-# ================== FIXED VERSION ==================
-
 # Built-in modules
 import asyncio
+import datetime
 import logging
 import os
-import signal
 import sys
-from datetime import date
 from html import escape
-from typing import Optional
 from urllib.parse import urlparse
 
-# Config - ИСПОЛЬЗОВАНИЕ ENVIRONMENT VARIABLES
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -25,7 +20,7 @@ if not BOT_TOKEN:
 if not REDIS_URL:
     raise ValueError("REDIS_URL not found in environment variables")
 
-# Database
+
 # Aiogram
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
@@ -37,8 +32,12 @@ from aiogram.fsm.storage.redis import RedisStorage
 # AsyncIOScheduler
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.cron import CronTrigger
+
+# db
 from db.pool import close_pool, init_pool
 from db.queries import get_allowed_notify_user, update_last_notify_date
+
+# Routes
 from handlers.admin_commands.admin import router as admin_router
 from handlers.admin_commands.mailing_to_user import router as mailing_to_user_router
 from handlers.admin_commands.timetable_parsing import router as timetable_parsing_router
@@ -62,12 +61,6 @@ from handlers.start_callback import router as start_callback_router
 from handlers.text import router as text_router
 from handlers.timetable import get_timetable
 from handlers.timetable_callback import router as timetable_router
-
-<<<<<<< HEAD
-# Keyboard
-=======
-#Keyboard
->>>>>>> 8249795a14b6211c837f564b8e91163985ea7c6b
 from keyboard.timetable import timetable_keyboard
 from middleware.agreement import AgreementMiddleware
 
@@ -82,7 +75,7 @@ from middleware.last_activity import LastActivityMiddleware
 def sanitize_url_for_logging(url: str) -> str:
     """Удаляет чувствительные данные из URL для логирования"""
     if "@" in url:
-        protocol, rest = url.split("://", 1)
+        protocol = url.split("://", 1)
         return f"{protocol}://***@***"
     return "***"
 
@@ -132,8 +125,6 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ================== RATE LIMITER ==================
-
-
 class RateLimiter:
     """Простой rate limiter на основе token bucket"""
 
@@ -150,8 +141,7 @@ class RateLimiter:
         self.last_check = current
 
         self.allowance += time_passed * (self.rate / self.per)
-        if self.allowance > self.rate:
-            self.allowance = self.rate
+        self.allowance = min(self.allowance, self.rate)
 
         if self.allowance < 1.0:
             sleep_time = (1.0 - self.allowance) * (self.per / self.rate)
@@ -162,22 +152,28 @@ class RateLimiter:
 
 
 # ================== BOT MANAGER ==================
-
-
 class BotManager:
     def __init__(self):
         self.bot: Bot = Bot(
             BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML)
         )
-        self.dp: Optional[Dispatcher] = None
+        self.dp: Dispatcher | None = None
         self.pool = None
+
+        # Сигнал "нужно начать завершение работы" (можно выставить вручную,
+        # например командой администратора, не дожидаясь остановки polling)
         self._shutdown_event = asyncio.Event()
+        # Сигнал "завершение работы полностью выполнено"
+        self._shutdown_done = asyncio.Event()
+        # Защита от параллельного/повторного вызова shutdown()
+        self._shutdown_lock = asyncio.Lock()
 
         self.scheduler = AsyncIOScheduler(timezone="Europe/Moscow")
-        self.send_queue: asyncio.Queue = asyncio.Queue()  # ИСПРАВЛЕНО: asyncio.Queue()
+        self.send_queue: asyncio.Queue = asyncio.Queue()
         self.rate_limiter = RateLimiter(rate=20, per=1.0)  # 20 сообщений/сек
 
         self._tasks: list[asyncio.Task] = []
+        self.polling_task: asyncio.Task | None = None
         self._redis_available = False
 
     async def _verify_redis_connection(self) -> bool:
@@ -205,6 +201,7 @@ class BotManager:
         try:
             logger.info("🚀 Starting polling...")
             await self.dp.start_polling(self.bot)
+            logger.info("📴 Polling завершился штатно (например, по сигналу)")
         except asyncio.CancelledError:
             logger.info("📴 Polling cancelled")
         except Exception as e:
@@ -284,6 +281,7 @@ class BotManager:
             # 🚀 Запуск polling
             polling_task = asyncio.create_task(self._start_polling(), name="polling")
             self._tasks.append(polling_task)
+            self.polling_task = polling_task
 
             logger.info("✅ BotManager initialized successfully")
 
@@ -299,7 +297,6 @@ class BotManager:
     # ================== SCHEDULER ==================
 
     async def start_scheduler(self):
-        """Запускает планировщик уведомлений"""
         try:
             self.scheduler.add_job(
                 self.process_notifications,
@@ -316,11 +313,10 @@ class BotManager:
             raise
 
     async def process_notifications(self):
-        """Получает пользователей и отправляет им расписание"""
         try:
             users = await asyncio.wait_for(
                 get_allowed_notify_user(),
-                timeout=10.0,  # ИСПРАВЛЕНО: добавлен timeout
+                timeout=10.0,
             )
 
             if not users:
@@ -342,9 +338,7 @@ class BotManager:
             logger.error(f"❌ Error in process_notifications: {e}", exc_info=True)
 
     async def send_schedule_to_user(self, user):
-        """Отправляет расписание конкретному пользователю"""
         try:
-            # ИСПРАВЛЕНО: валидация user_id
             user_id = user[0]
             if not is_valid_user_id(user_id):
                 logger.error(f"Invalid user_id: {user_id}")
@@ -353,17 +347,16 @@ class BotManager:
             group_name = user[6]
             study_form = user[14]
 
-            # ИСПРАВЛЕНО: валидация group_name
             if not isinstance(group_name, str) or len(group_name) > 100:
                 logger.error(f"Invalid group_name for user {user_id}: {group_name}")
                 return
 
-            today = date.today()
+            today = datetime.datetime.now().date()
 
             try:
                 result, urls = await asyncio.wait_for(
                     get_timetable(group_name=group_name, offset=0, form=study_form),
-                    timeout=10.0,  # ИСПРАВЛЕНО: timeout для get_timetable
+                    timeout=10.0,
                 )
             except asyncio.TimeoutError:
                 logger.warning(f"Timetable fetch timeout for user {user_id}")
@@ -375,7 +368,6 @@ class BotManager:
 
             schedule_text = result[0] if isinstance(result, tuple) else result
 
-            # Проверка на пустое расписание
             if any(
                 phrase in schedule_text
                 for phrase in [
@@ -386,14 +378,11 @@ class BotManager:
                 logger.debug(f"No classes for user {user_id}")
                 return
 
-            # ИСПРАВЛЕНО: валидация URLs
             valid_urls = [url for url in (urls or []) if is_valid_url(url)]
 
-            # Помещаем в очередь с экранированным текстом
             safe_text = escape_html(schedule_text)
             await self.send_queue.put((user_id, safe_text, valid_urls))
 
-            # Обновляем дату последней отправки
             try:
                 await asyncio.wait_for(
                     update_last_notify_date(user_id, today), timeout=5.0
@@ -405,12 +394,10 @@ class BotManager:
             logger.error(f"❌ Error in send_schedule_to_user: {e}", exc_info=True)
 
     async def sender_worker(self):
-        """Worker для отправки сообщений из очереди"""
         logger.info("🚀 Sender worker started")
 
         while not self._shutdown_event.is_set():
             try:
-                # Получаем сообщение с timeout
                 user_id, text, urls = await asyncio.wait_for(
                     self.send_queue.get(), timeout=1.0
                 )
@@ -424,10 +411,8 @@ class BotManager:
                 continue
 
             try:
-                # ИСПРАВЛЕНО: используется rate limiter
                 await self.rate_limiter.acquire()
 
-                # ИСПРАВЛЕНО: валидация перед отправкой
                 if not is_valid_user_id(user_id):
                     logger.error(f"Invalid user_id in queue: {user_id}")
                     self.send_queue.task_done()
@@ -446,73 +431,92 @@ class BotManager:
     # ================== SHUTDOWN ==================
 
     async def shutdown(self):
-        """Graceful shutdown всех компонентов"""
-        logger.info("🛑 Starting graceful shutdown...")
-        self._shutdown_event.set()
+        async with self._shutdown_lock:
+            if self._shutdown_done.is_set():
+                logger.debug("Shutdown already completed, skipping")
+                return
 
-        # Отменяем задачи
-        try:
-            for task in self._tasks:
-                if not task.done():
-                    task.cancel()
+            logger.info("🛑 Starting graceful shutdown...")
+            self._shutdown_event.set()
 
-            # Ждем завершения задач с timeout
-            await asyncio.wait_for(
-                asyncio.gather(*self._tasks, return_exceptions=True), timeout=5.0
-            )
-            logger.info("✅ All tasks cancelled")
+            # Отменяем фоновые задачи (sender_worker, polling — если ещё жив)
+            try:
+                for task in self._tasks:
+                    if not task.done():
+                        task.cancel()
 
-        except asyncio.TimeoutError:
-            logger.warning("⚠️ Some tasks did not shutdown gracefully")
-        except Exception as e:
-            logger.error(f"Error cancelling tasks: {e}")
+                await asyncio.wait_for(
+                    asyncio.gather(*self._tasks, return_exceptions=True), timeout=5.0
+                )
+                logger.info("✅ All tasks cancelled")
 
-        # Закрываем Dispatcher storage
-        try:
-            if self.dp and hasattr(self.dp, "storage") and self.dp.storage:
-                await self.dp.storage.close()
-                logger.info("✅ Storage closed")
-        except Exception as e:
-            logger.error(f"Error closing storage: {e}")
+            except asyncio.TimeoutError:
+                logger.warning("⚠️ Some tasks did not shutdown gracefully")
+            except Exception as e:
+                logger.error(f"Error cancelling tasks: {e}")
 
-        # Закрываем bot session
-        try:
-            await self.bot.session.close()
-            logger.info("✅ Bot session closed")
-        except Exception as e:
-            logger.error(f"Error closing bot session: {e}")
+            # Закрываем Dispatcher storage
+            try:
+                if self.dp and hasattr(self.dp, "storage") and self.dp.storage:
+                    await self.dp.storage.close()
+                    logger.info("✅ Storage closed")
+            except Exception as e:
+                logger.error(f"Error closing storage: {e}")
 
-        # Закрываем database pool
-        try:
-            if self.pool:
-                await close_pool()
-                logger.info("✅ Database pool closed")
-        except Exception as e:
-            logger.error(f"Error closing database: {e}")
+            # Закрываем bot session
+            try:
+                await self.bot.session.close()
+                logger.info("✅ Bot session closed")
+            except Exception as e:
+                logger.error(f"Error closing bot session: {e}")
 
-        # Останавливаем scheduler
-        try:
-            if self.scheduler.running:
-                self.scheduler.shutdown(wait=False)
-                logger.info("✅ Scheduler stopped")
-        except Exception as e:
-            logger.error(f"Error stopping scheduler: {e}")
+            # Закрываем database pool
+            try:
+                if self.pool:
+                    await close_pool()
+                    logger.info("✅ Database pool closed")
+            except Exception as e:
+                logger.error(f"Error closing database: {e}")
 
-        logger.info("🎯 BotManager shutdown complete")
+            # Останавливаем scheduler
+            try:
+                if self.scheduler.running:
+                    self.scheduler.shutdown(wait=False)
+                    logger.info("✅ Scheduler stopped")
+            except Exception as e:
+                logger.error(f"Error stopping scheduler: {e}")
+
+            logger.info("🎯 BotManager shutdown complete")
+            self._shutdown_done.set()
 
     def trigger_shutdown(self):
-        """Сигнал для начала shutdown"""
+        """Сигнал для начала shutdown (сам shutdown не выполняет).
+        Можно вызывать вручную, например из admin-команды бота."""
         if not self._shutdown_event.is_set():
             self._shutdown_event.set()
             logger.info("Shutdown triggered")
 
     async def wait_for_shutdown(self, timeout: float = 3600.0):
-        """Ждет сигнала shutdown с timeout"""
+        shutdown_waiter = asyncio.ensure_future(self._shutdown_event.wait())
+        waiters = {shutdown_waiter}
+        if self.polling_task is not None:
+            waiters.add(self.polling_task)
+
         try:
-            await asyncio.wait_for(self._shutdown_event.wait(), timeout=timeout)
-        except asyncio.TimeoutError:
+            done, _ = await asyncio.wait(
+                waiters, timeout=timeout, return_when=asyncio.FIRST_COMPLETED
+            )
+        finally:
+            if not shutdown_waiter.done():
+                shutdown_waiter.cancel()
+
+        if not done:
             logger.warning("⚠️ Shutdown timeout exceeded, forcing shutdown")
-            self.trigger_shutdown()
+        elif self.polling_task in done and not self._shutdown_event.is_set():
+            logger.info("📴 Polling завершился — инициируем полное завершение работы")
+
+        # В любом случае переходим к полному shutdown
+        self.trigger_shutdown()
 
 
 # ================== MAIN ==================
@@ -520,18 +524,9 @@ class BotManager:
 
 async def main():
     manager = BotManager()
-
-    def signal_handler():
-        logger.info("👋 Received shutdown signal")
-        asyncio.create_task(manager.shutdown())
+    exit_code = 0
 
     try:
-        # Регистрируем обработчик сигналов (для Unix систем)
-        if sys.platform != "win32":
-            loop = asyncio.get_running_loop()
-            for sig in (signal.SIGTERM, signal.SIGINT):
-                loop.add_signal_handler(sig, signal_handler)
-
         await manager.initialize()
         logger.info("✅ BotManager initialized successfully")
         logger.info("⏹️ Press Ctrl+C to stop the bot")
@@ -540,16 +535,19 @@ async def main():
 
     except KeyboardInterrupt:
         logger.info("👋 Keyboard interrupt received")
+
     except Exception as e:
         logger.error(f"❌ Unexpected error in main: {e}", exc_info=True)
+        exit_code = 1
+
     finally:
         await manager.shutdown()
+        sys.exit(exit_code)
 
 
 if __name__ == "__main__":
-    import selectors
-
     try:
+        import selectors
         asyncio.run(
             main(),
             loop_factory=lambda: asyncio.SelectorEventLoop(selectors.SelectSelector()),

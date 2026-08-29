@@ -8,12 +8,12 @@ def main_menu():
         InlineKeyboardButton(text="👤Профиль", callback_data="profile"),
         InlineKeyboardButton(text="💬Обратная связь", callback_data="chat_to_admin"),
         InlineKeyboardButton(text="⭐Оцените бота", url="https://forms.gle/1JqGv3832AZJymjA8", style="success"),
-        InlineKeyboardButton(text="🆕Нововведения", callback_data="news", style="primary")
+        InlineKeyboardButton(text="🆕Нововведения", callback_data="news", style="primary"),
+        InlineKeyboardButton(text="Для владельцев групп", callback_data="for_admins")
     )
 
-
     builder.adjust(2)
-    return builder.as_markup(resize_keyboard=True)
+    return builder.as_markup()
 
 def back_to_menu():
     return InlineKeyboardMarkup(
@@ -22,7 +22,4 @@ def back_to_menu():
                 InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_menu"),
             ]
         ],
-        resize_keyboard=True
     )
-
-

@@ -1,5 +1,6 @@
 from db.queries import execute_query
 
+
 async def new_withdrawal(data: dict):
     await execute_query(
         query="insert into finance (application_number, user_id, amount, card_number, status) values (%s, %s, %s, %s, %s)",

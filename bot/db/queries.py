@@ -1,7 +1,9 @@
-from db.pool import get_pool
 import datetime
 
-async def execute_query(query: str, params: tuple = (), fetch: str = None):
+from db.pool import get_pool
+
+
+async def execute_query(query: str, params: tuple = (), fetch: str | None = None):
     """
     Универсальная функция для выполнения запросов через пул.
 
@@ -13,14 +15,13 @@ async def execute_query(query: str, params: tuple = (), fetch: str = None):
 
     pool = await get_pool()
 
-    async with pool.connection() as conn:
-        async with conn.cursor() as cur:
-            await cur.execute(query, params)
-            if fetch == "one":
-                return await cur.fetchone()
-            elif fetch == "all":
-                return await cur.fetchall()
-            return None
+    async with pool.connection() as conn, conn.cursor() as cur:
+        await cur.execute(query, params)
+        if fetch == "one":
+            return await cur.fetchone()
+        elif fetch == "all":
+            return await cur.fetchall()
+        return None
 
 
 async def get_allowed_notify_user():
@@ -228,7 +229,7 @@ async def set_click_count(user_id: int):
 async def get_user_notification_time(user_id):
     req = await execute_query(
         query="""
-            select notification_time from users 
+            select notification_time from users
             where user_id = %s""",
         params=(user_id,),
         fetch='one',

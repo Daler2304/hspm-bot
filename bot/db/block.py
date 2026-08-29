@@ -1,5 +1,6 @@
 from db.queries import execute_query
 
+
 async def is_blocked(user_id: int):
     query = """
     SELECT blocked FROM users WHERE user_id = %s

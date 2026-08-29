@@ -1,22 +1,22 @@
-from aiogram import BaseMiddleware
-from aiogram.types import Message, CallbackQuery, TelegramObject
-from typing import Callable, Awaitable, Dict, Any
+from collections.abc import Awaitable, Callable
 from datetime import datetime, timezone
-from db.queries import set_last_activity, set_click_count
+from typing import Any
+
+from aiogram import BaseMiddleware
+from aiogram.types import CallbackQuery, Message, TelegramObject
+from db.queries import set_click_count, set_last_activity
+
 
 class LastActivityMiddleware(BaseMiddleware):
     async def __call__(
         self,
-        handler: Callable[[TelegramObject, Dict[str, Any]], Awaitable[Any]],
+        handler: Callable[[TelegramObject, dict[str, Any]], Awaitable[Any]],
         event: TelegramObject,
-        data: Dict[str, Any],
+        data: dict[str, Any],
     ):
         user_id = None
 
-        if isinstance(event, Message) and event.from_user:
-            user_id = event.from_user.id
-
-        elif isinstance(event, CallbackQuery) and event.from_user:
+        if isinstance(event, Message) and event.from_user or isinstance(event, CallbackQuery) and event.from_user:
             user_id = event.from_user.id
 
         if user_id:

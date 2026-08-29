@@ -1,6 +1,7 @@
 from aiogram.types import InlineKeyboardButton
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
+
 def cancel_entering_user_id():
     builder = InlineKeyboardBuilder()
     builder.add(InlineKeyboardButton(text="Отменить", callback_data="cancel_entering_user_id", style="danger"))

@@ -1,9 +1,9 @@
 # db/pool.py
-import logging
 import asyncio
-from psycopg_pool import AsyncConnectionPool
+import logging
 
 import config
+from psycopg_pool import AsyncConnectionPool
 
 pool: AsyncConnectionPool | None = None
 
