@@ -1,5 +1,7 @@
-.idea
-.venv
+.zed/
+.idea/
+.venv/
 .env
-backup
-donation
+backup/
+donation/
+__pycache__/
