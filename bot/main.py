@@ -63,7 +63,11 @@ from handlers.text import router as text_router
 from handlers.timetable import get_timetable
 from handlers.timetable_callback import router as timetable_router
 
+<<<<<<< HEAD
 # Keyboard
+=======
+#Keyboard
+>>>>>>> 8249795a14b6211c837f564b8e91163985ea7c6b
 from keyboard.timetable import timetable_keyboard
 from middleware.agreement import AgreementMiddleware
 
