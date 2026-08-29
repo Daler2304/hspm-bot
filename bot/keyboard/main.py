@@ -9,10 +9,10 @@ def main_menu():
         InlineKeyboardButton(text="💬Обратная связь", callback_data="chat_to_admin"),
         InlineKeyboardButton(text="⭐Оцените бота", url="https://forms.gle/1JqGv3832AZJymjA8", style="success"),
         InlineKeyboardButton(text="🆕Нововведения", callback_data="news", style="primary"),
-        InlineKeyboardButton(text="Для владельцев групп", callback_data="for_admins")
+        InlineKeyboardButton(text="Для владельцев групп", callback_data="for_admins", style="")
     )
 
-    builder.adjust(2)
+    builder.adjust(2, 2, 1, 1)
     return builder.as_markup()
 
 def back_to_menu():

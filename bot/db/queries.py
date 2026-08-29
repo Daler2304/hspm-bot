@@ -1,4 +1,5 @@
 import datetime
+from typing import Any
 
 from db.pool import get_pool
 
@@ -306,3 +307,39 @@ async def get_user_by_id_to_send_msg(user_id: int):
 
 async def review(user_id: int):
     pass
+
+async def get_user_profile(user_id: int) -> dict[str, Any] | None:
+    query = """
+        SELECT first_name, last_name, username
+        FROM users
+        WHERE user_id = %s
+    """
+    row = await execute_query(query, (user_id,), fetch="one")
+    if row is None:
+        return None
+
+    first_name, last_name, username = row
+    return {
+        "first_name": first_name,
+        "last_name": last_name,
+        "username": username,
+    }
+
+async def update_user_profile(
+    user_id: int,
+    first_name: str | None,
+    last_name: str | None,
+    username: str | None,
+) -> None:
+    query = """
+        UPDATE users
+        SET first_name = %s,
+            last_name = %s,
+            username = %s
+        WHERE user_id = %s
+    """
+    await execute_query(
+        query,
+        (first_name, last_name, username, user_id),
+        fetch=None,
+    )
