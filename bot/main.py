@@ -3,12 +3,12 @@
 # Built-in modules
 import asyncio
 import logging
-import sys
-import signal
 import os
-from typing import Optional
+import signal
+import sys
 from datetime import date
 from html import escape
+from typing import Optional
 from urllib.parse import urlparse
 
 # Config - ИСПОЛЬЗОВАНИЕ ENVIRONMENT VARIABLES
@@ -26,58 +26,59 @@ if not REDIS_URL:
     raise ValueError("REDIS_URL not found in environment variables")
 
 # Database
-from db.pool import init_pool, close_pool
-from db.queries import update_last_notify_date, get_allowed_notify_user
-
-# AsyncIOScheduler
-from apscheduler.schedulers.asyncio import AsyncIOScheduler
-from apscheduler.triggers.cron import CronTrigger
-
 # Aiogram
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
-# Handlers
-from handlers.commands.start import router as start_router
-from handlers.text import router as text_router
-from handlers.start_callback import router as start_callback_router
-from handlers.admin_commands.timetable_parsing import router as timetable_parsing_router
-from handlers.report import router as report_router
-from handlers.commands.info import router as info_router
-from handlers.commands.statistic import router as statistic_router
-from handlers.timetable_callback import router as timetable_router
-from handlers.profile_callback import router as profile_router
+# FSM
+from aiogram.fsm.storage.redis import RedisStorage
+
+# AsyncIOScheduler
+from apscheduler.schedulers.asyncio import AsyncIOScheduler
+from apscheduler.triggers.cron import CronTrigger
+from db.pool import close_pool, init_pool
+from db.queries import get_allowed_notify_user, update_last_notify_date
 from handlers.admin_commands.admin import router as admin_router
 from handlers.admin_commands.mailing_to_user import router as mailing_to_user_router
-from handlers.timetable import get_timetable
-from handlers.bot_blocked_by_user import router as blocked_by_user_router
-from handlers.agreement_callback import router as agreement_callback_router
+from handlers.admin_commands.timetable_parsing import router as timetable_parsing_router
+from handlers.admin_commands.withdrawal_callbacks import (
+    router as withdrawal_callbacks_router,
+)
+from handlers.admin_commands.withdrawal_open import router as withdrawal_open_router
 
 # Admin withdrawals
 from handlers.admin_commands.withdrawals import router as withdrawals_router
-from handlers.admin_commands.withdrawal_open import router as withdrawal_open_router
-from handlers.admin_commands.withdrawal_callbacks import router as withdrawal_callbacks_router
+from handlers.agreement_callback import router as agreement_callback_router
+from handlers.bot_blocked_by_user import router as blocked_by_user_router
+from handlers.commands.info import router as info_router
+
+# Handlers
+from handlers.commands.start import router as start_router
+from handlers.commands.statistic import router as statistic_router
+from handlers.profile_callback import router as profile_router
+from handlers.report import router as report_router
+from handlers.start_callback import router as start_callback_router
+from handlers.text import router as text_router
+from handlers.timetable import get_timetable
+from handlers.timetable_callback import router as timetable_router
+
+# Keyboard
+from keyboard.timetable import timetable_keyboard
+from middleware.agreement import AgreementMiddleware
 
 # Middleware
 from middleware.group_check import GroupCheckMiddleware
 from middleware.is_blocked import BlockedMiddleware
 from middleware.last_activity import LastActivityMiddleware
-from middleware.agreement import AgreementMiddleware
-
-# FSM
-from aiogram.fsm.storage.redis import RedisStorage
-
-#Keyboard
-from keyboard.timetable import timetable_keyboard
-
 
 # ================== UTILITIES ==================
 
+
 def sanitize_url_for_logging(url: str) -> str:
     """Удаляет чувствительные данные из URL для логирования"""
-    if '@' in url:
-        protocol, rest = url.split('://', 1)
+    if "@" in url:
+        protocol, rest = url.split("://", 1)
         return f"{protocol}://***@***"
     return "***"
 
@@ -93,11 +94,13 @@ def is_valid_url(url: str, max_length: int = 2048) -> bool:
         return False
     try:
         result = urlparse(url)
-        return all([
-            result.scheme in ('http', 'https'),
-            result.netloc,
-            result.netloc.count('.') > 0  # Минимум одна точка в домене
-        ])
+        return all(
+            [
+                result.scheme in ("http", "https"),
+                result.netloc,
+                result.netloc.count(".") > 0,  # Минимум одна точка в домене
+            ]
+        )
     except Exception:
         return False
 
@@ -113,18 +116,19 @@ def escape_html(text: str, max_length: int = 4096) -> str:
 
 # ================== LOGGING SETUP ==================
 
-logging.getLogger('apscheduler').setLevel(logging.WARNING)
+logging.getLogger("apscheduler").setLevel(logging.WARNING)
 
 logging.basicConfig(
     level=getattr(logging, LOG_LEVEL, logging.INFO),
-    format='%(asctime)s - %(filename)s:%(lineno)d - %(name)s - %(levelname)s - %(message)s',
-    datefmt='%Y-%m-%d %H:%M:%S',
+    format="%(asctime)s - %(filename)s:%(lineno)d - %(name)s - %(levelname)s - %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
     stream=sys.stdout,
 )
 
 logger = logging.getLogger(__name__)
 
 # ================== RATE LIMITER ==================
+
 
 class RateLimiter:
     """Простой rate limiter на основе token bucket"""
@@ -155,11 +159,11 @@ class RateLimiter:
 
 # ================== BOT MANAGER ==================
 
+
 class BotManager:
     def __init__(self):
         self.bot: Bot = Bot(
-            BOT_TOKEN,
-            default=DefaultBotProperties(parse_mode=ParseMode.HTML)
+            BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML)
         )
         self.dp: Optional[Dispatcher] = None
         self.pool = None
@@ -176,9 +180,9 @@ class BotManager:
         """Проверяет доступность Redis перед инициализацией"""
         try:
             import redis.asyncio as aioredis
+
             redis = await asyncio.wait_for(
-                aioredis.from_url(REDIS_URL, decode_responses=True),
-                timeout=5.0
+                aioredis.from_url(REDIS_URL, decode_responses=True), timeout=5.0
             )
             await redis.ping()
             await redis.close()
@@ -188,7 +192,9 @@ class BotManager:
             logger.error("❌ Redis connection timeout")
             return False
         except Exception as e:
-            logger.error(f"❌ Redis connection failed: {sanitize_url_for_logging(REDIS_URL)} - {e}")
+            logger.error(
+                f"❌ Redis connection failed: {sanitize_url_for_logging(REDIS_URL)} - {e}"
+            )
             return False
 
     async def _start_polling(self):
@@ -209,7 +215,9 @@ class BotManager:
             self._redis_available = await self._verify_redis_connection()
 
             if not self._redis_available:
-                raise ConnectionError("Redis is not available. Cannot initialize FSM storage.")
+                raise ConnectionError(
+                    "Redis is not available. Cannot initialize FSM storage."
+                )
 
             # FSM с Redis
             storage = RedisStorage.from_url(
@@ -239,7 +247,7 @@ class BotManager:
                 statistic_router,
                 start_callback_router,
                 report_router,
-                text_router
+                text_router,
             )
 
             # Middleware
@@ -260,7 +268,9 @@ class BotManager:
             logger.info("✅ Database pool initialized")
 
             # Фоновые задачи
-            sender_task = asyncio.create_task(self.sender_worker(), name="sender_worker")
+            sender_task = asyncio.create_task(
+                self.sender_worker(), name="sender_worker"
+            )
             self._tasks.append(sender_task)
             logger.info("✅ Sender worker started")
 
@@ -306,7 +316,7 @@ class BotManager:
         try:
             users = await asyncio.wait_for(
                 get_allowed_notify_user(),
-                timeout=10.0  # ИСПРАВЛЕНО: добавлен timeout
+                timeout=10.0,  # ИСПРАВЛЕНО: добавлен timeout
             )
 
             if not users:
@@ -348,12 +358,8 @@ class BotManager:
 
             try:
                 result, urls = await asyncio.wait_for(
-                    get_timetable(
-                        group_name=group_name,
-                        offset=0,
-                        form=study_form
-                    ),
-                    timeout=10.0  # ИСПРАВЛЕНО: timeout для get_timetable
+                    get_timetable(group_name=group_name, offset=0, form=study_form),
+                    timeout=10.0,  # ИСПРАВЛЕНО: timeout для get_timetable
                 )
             except asyncio.TimeoutError:
                 logger.warning(f"Timetable fetch timeout for user {user_id}")
@@ -366,10 +372,13 @@ class BotManager:
             schedule_text = result[0] if isinstance(result, tuple) else result
 
             # Проверка на пустое расписание
-            if any(phrase in schedule_text for phrase in [
-                "Дата находится вне диапазона учебного семестра",
-                "Нет занятий"
-            ]):
+            if any(
+                phrase in schedule_text
+                for phrase in [
+                    "Дата находится вне диапазона учебного семестра",
+                    "Нет занятий",
+                ]
+            ):
                 logger.debug(f"No classes for user {user_id}")
                 return
 
@@ -383,8 +392,7 @@ class BotManager:
             # Обновляем дату последней отправки
             try:
                 await asyncio.wait_for(
-                    update_last_notify_date(user_id, today),
-                    timeout=5.0
+                    update_last_notify_date(user_id, today), timeout=5.0
                 )
             except asyncio.TimeoutError:
                 logger.warning(f"Failed to update notify date for user {user_id}")
@@ -400,8 +408,7 @@ class BotManager:
             try:
                 # Получаем сообщение с timeout
                 user_id, text, urls = await asyncio.wait_for(
-                    self.send_queue.get(),
-                    timeout=1.0
+                    self.send_queue.get(), timeout=1.0
                 )
             except asyncio.TimeoutError:
                 continue
@@ -423,9 +430,7 @@ class BotManager:
                     continue
 
                 await self.bot.send_message(
-                    user_id,
-                    text,
-                    reply_markup=timetable_keyboard(urls)
+                    user_id, text, reply_markup=timetable_keyboard(urls)
                 )
                 logger.debug(f"✅ Message sent to {user_id}")
 
@@ -449,8 +454,7 @@ class BotManager:
 
             # Ждем завершения задач с timeout
             await asyncio.wait_for(
-                asyncio.gather(*self._tasks, return_exceptions=True),
-                timeout=5.0
+                asyncio.gather(*self._tasks, return_exceptions=True), timeout=5.0
             )
             logger.info("✅ All tasks cancelled")
 
@@ -461,7 +465,7 @@ class BotManager:
 
         # Закрываем Dispatcher storage
         try:
-            if self.dp and hasattr(self.dp, 'storage') and self.dp.storage:
+            if self.dp and hasattr(self.dp, "storage") and self.dp.storage:
                 await self.dp.storage.close()
                 logger.info("✅ Storage closed")
         except Exception as e:
@@ -509,6 +513,7 @@ class BotManager:
 
 # ================== MAIN ==================
 
+
 async def main():
     manager = BotManager()
 
@@ -518,7 +523,7 @@ async def main():
 
     try:
         # Регистрируем обработчик сигналов (для Unix систем)
-        if sys.platform != 'win32':
+        if sys.platform != "win32":
             loop = asyncio.get_running_loop()
             for sig in (signal.SIGTERM, signal.SIGINT):
                 loop.add_signal_handler(sig, signal_handler)
@@ -541,7 +546,10 @@ if __name__ == "__main__":
     import selectors
 
     try:
-        asyncio.run(main(), loop_factory=lambda: asyncio.SelectorEventLoop(selectors.SelectSelector()))
+        asyncio.run(
+            main(),
+            loop_factory=lambda: asyncio.SelectorEventLoop(selectors.SelectSelector()),
+        )
     except KeyboardInterrupt:
         logger.info("👋 Application terminated by user")
     except Exception as e:
