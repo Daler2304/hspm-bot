@@ -3,16 +3,25 @@ import datetime
 from aiogram import Router
 from aiogram.fsm.context import FSMContext
 from aiogram.types import Message
-
+from config import ADMIN_ID
+from db.queries import (
+    get_user_group,
+    get_user_notification_time,
+    get_user_study_form,
+    set_card_number,
+    set_date_offset,
+    set_user_notification_time,
+)
 from handlers.timetable import get_timetable
-from keyboard.timetable import timetable_keyboard, cancel_entering_date
 from keyboard.profile import submit_card_number
 from keyboard.time_kb import time_kb
-from states.user_states import SendMessageToAdminState, TimetableState, WithdrawalState, UpdateNotifyTime
-from db.queries import set_date_offset, get_user_group, set_card_number, get_user_study_form, \
-    set_user_notification_time, get_user_notification_time, get_user_by_id
-from config import ADMIN_ID
-
+from keyboard.timetable import cancel_entering_date, timetable_keyboard
+from states.user_states import (
+    SendMessageToAdminState,
+    TimetableState,
+    UpdateNotifyTime,
+    WithdrawalState,
+)
 
 router = Router()
 # ожидание ввода текста для отправки админу

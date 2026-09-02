@@ -1,15 +1,25 @@
-from aiogram import Router, F, html
+from aiogram import F, Router, html
 from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery
-
-from keyboard.main import main_menu
+from config import (
+    FORMS,
+    IMT_DAY,
+    IMT_EVENING,
+    IMT_MAGISTER,
+    IPTO_DAY,
+    IPTO_EVENING,
+    IPTO_MAGISTER,
+)
+from db.queries import (
+    clear_user_institute_and_group,
+    set_user_group,
+    set_user_institute,
+    set_user_study_form,
+)
 from keyboard.groups import GroupsListKb
 from keyboard.institutes import institutes_keyboard
+from keyboard.main import main_menu
 from keyboard.study_form import study_form
-
-from config import IMT_EVENING, IPTO_EVENING, FORMS, IMT_DAY, IPTO_DAY, IMT_MAGISTER, IPTO_MAGISTER
-
-from db.queries import set_user_institute, set_user_group, clear_user_institute_and_group, set_user_study_form
 from states.user_states import StudyState
 
 router = Router()

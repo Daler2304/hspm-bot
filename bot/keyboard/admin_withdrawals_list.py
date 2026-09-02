@@ -1,5 +1,6 @@
-from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
+from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from utils.withdrawal_status import format_status
+
 
 def withdrawals_list_kb(withdrawals: list[tuple[int, str]]):
     buttons = []

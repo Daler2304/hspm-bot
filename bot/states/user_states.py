@@ -1,4 +1,5 @@
-from aiogram.fsm.state import StatesGroup, State
+from aiogram.fsm.state import State, StatesGroup
+
 
 class SendMessageToAdminState(StatesGroup):
     waiting = State()
@@ -15,4 +16,7 @@ class StudyState(StatesGroup):
     choose_group = State()
 
 class UpdateNotifyTime(StatesGroup):
+    waiting = State()
+
+class WaitingForForwardMessage(StatesGroup):
     waiting = State()

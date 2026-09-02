@@ -1,6 +1,7 @@
 from aiogram.types import InlineKeyboardButton
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
+
 def agreement_keyboard():
     builder = InlineKeyboardBuilder()
     builder.add(InlineKeyboardButton(text="✅Принять", callback_data="accept_agreement", style="success"))

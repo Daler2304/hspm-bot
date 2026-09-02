@@ -1,7 +1,7 @@
+import validators
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-import validators
 
 def timetable_keyboard(urls=None) -> InlineKeyboardMarkup:
     builder = InlineKeyboardBuilder()

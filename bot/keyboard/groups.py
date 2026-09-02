@@ -1,6 +1,13 @@
 from aiogram.types import InlineKeyboardButton
 from aiogram.utils.keyboard import InlineKeyboardBuilder
-from config import IPTO_EVENING, IMT_EVENING, IPTO_DAY, IMT_DAY, IPTO_MAGISTER, IMT_MAGISTER
+from config import (
+    IMT_DAY,
+    IMT_EVENING,
+    IMT_MAGISTER,
+    IPTO_DAY,
+    IPTO_EVENING,
+    IPTO_MAGISTER,
+)
 
 
 class GroupsListKb:
@@ -11,7 +18,7 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()
 
     @staticmethod
     def ipto_day_keyboard():
@@ -20,7 +27,7 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()
 
     @staticmethod
     def ipto_magister_keyboard():
@@ -29,7 +36,7 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()
 
 
 
@@ -40,7 +47,7 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()
 
     @staticmethod
     def imt_day_keyboard():
@@ -49,7 +56,7 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()
 
     @staticmethod
     def imt_magister_keyboard():
@@ -58,4 +65,4 @@ class GroupsListKb:
             builder.add(InlineKeyboardButton(text=group, callback_data=f"{group}"))
         builder.add(InlineKeyboardButton(text="⬅️Назад", callback_data="back_to_institutes"))
         builder.adjust(2)
-        return builder.as_markup(resize_keyboard=True)
+        return builder.as_markup()

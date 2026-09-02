@@ -6,7 +6,7 @@ import traceback
 from aiogram import F, Router, html
 from aiogram.exceptions import TelegramBadRequest
 from aiogram.fsm.context import FSMContext
-from aiogram.types import CallbackQuery, MessageEntity
+from aiogram.types import CallbackQuery
 from config import ADMIN_ID
 from db.finance import get_user_withdrawals, new_withdrawal
 from db.queries import (
@@ -47,12 +47,8 @@ async def profile_callback(call: CallbackQuery):
         dt = datetime.datetime.strptime(str(user_reg_date), "%Y-%m-%d %H:%M:%S.%f")
         ref_link = f"https://t.me/hspm_robot?start={call.message.chat.id}"
 
-        text = f"""👨‍🎓 ВШПМ Расписание 📚\n\n✅ Актуальное расписание\n✅ Быстрый доступ\n\nПрисоединяйся!"""
-        uid = (
-            str(call.message.chat.id)[0 : len(str(call.message.chat.id)) - 1]
-            + "\u200b"
-            + str(call.message.chat.id)[-1]
-        )
+        text = """👨‍🎓 ВШПМ Расписание 📚\n\n✅ Актуальное расписание\n✅ Быстрый доступ\n\nПрисоединяйся!"""
+        uid = call.message.from_user.id
 
         link = f"https://t.me/share/url?text={text}&url={ref_link}"
 
@@ -74,11 +70,6 @@ async def profile_callback(call: CallbackQuery):
 """,
             disable_web_page_preview=True,
             reply_markup=profile_keyboard(link),
-            entities=[
-                MessageEntity(
-                    type="text", length=len(str(call.message.chat.id)), offset=0
-                )
-            ],
         )
     except Exception as e:
         print(e)
@@ -90,9 +81,9 @@ async def withdrawal_callback(call: CallbackQuery, state: FSMContext):
     balance = await get_balance(call.message.chat.id)
     if balance >= 50:
         try:
-            await state.set_state(WithdrawalState().waiting)
+            await state.set_state(WithdrawalState.waiting)
             await call.message.edit_text(
-                "Напишите номер карты (Mir)", reply_markup=cancel_entering_cardnum()
+                "Напишите номер карты/телефона\nВнимание! Будет выведено вся доступная сумма!", reply_markup=cancel_entering_cardnum()
             )
         except Exception as e:
             logging.error(e)
@@ -195,7 +186,7 @@ async def notification_settings(call: CallbackQuery):
 )
 async def change_time(call: CallbackQuery, state: FSMContext):
     if call.data == "enter_notify_time":
-        await state.set_state(UpdateNotifyTime().waiting)
+        await state.set_state(UpdateNotifyTime.waiting)
         await call.message.edit_text(text="Введите время в формате ЧЧ:ММ")
 
     else:
@@ -256,9 +247,7 @@ async def news(call: CallbackQuery):
     )
 
 
-@router.callback_query(
-    F.data == "cancel_sending_to_admin", SendMessageToAdminState.waiting
-)
+@router.callback_query(F.data == "cancel_sending_to_admin", SendMessageToAdminState.waiting)
 async def cancel_sending_to_admin(call: CallbackQuery, state: FSMContext):
     await state.clear()
     await call.message.edit_text("📃Главное меню", reply_markup=main_menu())

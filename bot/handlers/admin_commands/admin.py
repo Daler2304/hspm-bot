@@ -1,18 +1,19 @@
 import asyncio
-from aiogram import Router, Bot, F
-from aiogram.filters import Command
-from aiogram.types import Message, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup
+
+from aiogram import Bot, F, Router
+from aiogram.exceptions import TelegramBadRequest, TelegramRetryAfter
+from aiogram.filters import Command, StateFilter
 from aiogram.fsm.context import FSMContext
-from aiogram.exceptions import TelegramRetryAfter, TelegramBadRequest
-from aiogram.filters import StateFilter
-
-from keyboard.send_msg_to_user_by_id import cancel_entering_message_to_user
-from states.admin_states import SendToUser
-
-
-from states.admin_states import MailingToAll
-from db.queries import get_all_users, get_user_by_id_to_send_msg
+from aiogram.types import (
+    CallbackQuery,
+    InlineKeyboardButton,
+    InlineKeyboardMarkup,
+    Message,
+)
 from config import ADMIN_ID
+from db.queries import get_all_users, get_user_by_id_to_send_msg
+from keyboard.send_msg_to_user_by_id import cancel_entering_message_to_user
+from states.admin_states import MailingToAll, SendToUser
 
 router = Router()
 
@@ -189,20 +190,20 @@ async def execute_mailing(bot: Bot, users: list, text: str, admin_id: int, state
 
             # Обновляем статус каждые 5 отправок или каждые 10%
             update_interval = max(5, total // 20)  # Не чаще чем 20 раз за всю рассылку
-            if (i + 1) % update_interval == 0 or (i + 1) == total:
-                if status_msg:
-                    try:
-                        progress = (i + 1) / total * 100
-                        await status_msg.edit_text(
-                            f"🔄 <b>Рассылка в процессе</b>\n\n"
-                            f"📊 Всего пользователей: <code>{total}</code>\n"
-                            f"✅ Успешно: <code>{successful}</code>\n"
-                            f"❌ Ошибок: <code>{failed}</code>\n"
-                            f"📈 Прогресс: <code>{i + 1}/{total}</code> (<code>{progress:.1f}%</code>)",
-                            parse_mode="HTML"
-                        )
-                    except:
-                        pass
+            if ((i + 1) % update_interval == 0 or (i + 1) == total) and status_msg:
+
+                try:
+                    progress = (i + 1) / total * 100
+                    await status_msg.edit_text(
+                        f"🔄 <b>Рассылка в процессе</b>\n\n"
+                        f"📊 Всего пользователей: <code>{total}</code>\n"
+                        f"✅ Успешно: <code>{successful}</code>\n"
+                        f"❌ Ошибок: <code>{failed}</code>\n"
+                        f"📈 Прогресс: <code>{i + 1}/{total}</code> (<code>{progress:.1f}%</code>)",
+                        parse_mode="HTML"
+                    )
+                except:
+                    ...
 
             # Задержка для соблюдения лимитов (0.05-0.1 секунды на сообщение)
             await asyncio.sleep(0.08)
@@ -224,7 +225,7 @@ async def execute_mailing(bot: Bot, users: list, text: str, admin_id: int, state
     )
 
     if failed_users:
-        report += f"❌ <b>Ошибки:</b>\n"
+        report += "❌ <b>Ошибки:</b>\n"
         for user_id, error in failed_users:
             report += f"• <code>{user_id}</code>: {error[:100]}\n"
 
@@ -253,7 +254,7 @@ async def execute_mailing(bot: Bot, users: list, text: str, admin_id: int, state
         try:
             await status_msg.delete()
         except:
-            pass
+            ...
 
 
 # === Функция отправки с повторными попытками ===
@@ -375,7 +376,7 @@ async def waiting_for_text_handler(message: Message, state: FSMContext):
             message_id=last_bot_message_id
         )
     except:
-        pass
+        ...
 
     # сохраняем текст
     await state.update_data(text=message.text)
@@ -397,7 +398,7 @@ async def cancel_entering_message_to_user_handler(call: CallbackQuery, state: FS
 
 
 @router.callback_query(F.data == "cancel_entering_user_id", SendToUser.waiting_for_id)
-async def cancel_entering_message_to_user_handler(call: CallbackQuery, state: FSMContext):
+async def cancel_entering_user_id_handler(call: CallbackQuery, state: FSMContext):
     await state.clear()
     await call.message.answer("Отменена отправка")
 
@@ -409,8 +410,4 @@ async def submit_entering_message_to_user_handler(call: CallbackQuery, state: FS
     text = data.get('text')
     await call.message.bot.send_message(chat_id=user_id, text=text)
     await call.message.answer(f"✅Сообщение отправлено UID: {user_id}")
-    await state.clear()
-
-@router.callback_query(F.data == "")
-async def cancel_submitting_message_to_user(call: CallbackQuery, state: FSMContext):
     await state.clear()

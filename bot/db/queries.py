@@ -27,7 +27,6 @@ async def execute_query(query: str, params: tuple = (), fetch: str | None = None
 
 async def get_allowed_notify_user():
     now = datetime.datetime.now().strftime("%H:%M")
-
     query = """
             SELECT *
             FROM users

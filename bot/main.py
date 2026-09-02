@@ -7,6 +7,7 @@ import sys
 from html import escape
 from urllib.parse import urlparse
 
+from db.group_admin import get_allowed_notify_groups, update_group_last_notify_date
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -55,6 +56,7 @@ from handlers.commands.info import router as info_router
 # Handlers
 from handlers.commands.start import router as start_router
 from handlers.commands.statistic import router as statistic_router
+from handlers.for_admins import router as for_admins_router
 from handlers.profile_callback import router as profile_router
 from handlers.report import router as report_router
 from handlers.start_callback import router as start_callback_router
@@ -62,9 +64,9 @@ from handlers.text import router as text_router
 from handlers.timetable import get_timetable
 from handlers.timetable_callback import router as timetable_router
 from keyboard.timetable import timetable_keyboard
-from middleware.agreement import AgreementMiddleware
 
 # Middleware
+from middleware.agreement import AgreementMiddleware
 from middleware.group_check import GroupCheckMiddleware
 from middleware.is_blocked import BlockedMiddleware
 from middleware.last_activity import LastActivityMiddleware
@@ -80,9 +82,6 @@ def sanitize_url_for_logging(url: str) -> str:
     return "***"
 
 
-def is_valid_user_id(user_id) -> bool:
-    """Проверяет валидность Telegram user_id"""
-    return isinstance(user_id, int) and user_id > 0
 
 
 def is_valid_url(url: str, max_length: int = 2048) -> bool:
@@ -100,15 +99,6 @@ def is_valid_url(url: str, max_length: int = 2048) -> bool:
         )
     except Exception:
         return False
-
-
-def escape_html(text: str, max_length: int = 4096) -> str:
-    """Экранирует HTML теги и ограничивает длину"""
-    if not isinstance(text, str):
-        return ""
-
-    text = text[:max_length]  # Ограничиваем длину
-    return escape(text)
 
 
 # ================== LOGGING SETUP ==================
@@ -170,6 +160,7 @@ class BotManager:
 
         self.scheduler = AsyncIOScheduler(timezone="Europe/Moscow")
         self.send_queue: asyncio.Queue = asyncio.Queue()
+        self.group_send_queue: asyncio.Queue = asyncio.Queue()
         self.rate_limiter = RateLimiter(rate=20, per=1.0)  # 20 сообщений/сек
 
         self._tasks: list[asyncio.Task] = []
@@ -248,6 +239,7 @@ class BotManager:
                 statistic_router,
                 start_callback_router,
                 report_router,
+                for_admins_router,
                 text_router,
             )
 
@@ -274,6 +266,12 @@ class BotManager:
             )
             self._tasks.append(sender_task)
             logger.info("✅ Sender worker started")
+
+            group_sender_task = asyncio.create_task(
+                self.group_sender_worker(), name="group_sender_worker"
+            )
+            self._tasks.append(group_sender_task)
+            logger.info("✅ Group sender worker started")
 
             await self.start_scheduler()
             logger.info("✅ Scheduler started")
@@ -306,10 +304,25 @@ class BotManager:
                 max_instances=1,
                 misfire_grace_time=59,
             )
+
+            self.scheduler.add_job(
+                self.process_group_notifications,
+                CronTrigger(second=0),
+                id="group_schedule_dispatcher",
+                replace_existing=True,
+                max_instances=1,
+                misfire_grace_time=59,
+            )
+
             self.scheduler.start()
+
             logger.info("📅 Scheduler started")
+
         except Exception as e:
-            logger.error(f"❌ Scheduler start failed: {e}", exc_info=True)
+            logger.error(
+                f"❌ Scheduler start failed: {e}",
+                exc_info=True,
+            )
             raise
 
     async def process_notifications(self):
@@ -320,10 +333,10 @@ class BotManager:
             )
 
             if not users:
-                logger.debug("No users to notify")
+                logger.info("No users to notify")
                 return
 
-            logger.debug(f"Processing notifications for {len(users)} users")
+            logger.info(f"Processing notifications for {len(users)} users")
 
             for user in users:
                 try:
@@ -337,12 +350,47 @@ class BotManager:
         except Exception as e:
             logger.error(f"❌ Error in process_notifications: {e}", exc_info=True)
 
+    async def process_group_notifications(self):
+        try:
+            groups = await asyncio.wait_for(
+                get_allowed_notify_groups(),
+                timeout=10.0,
+            )
+
+            if not groups:
+                logger.info("No groups to notify")
+                return
+
+            logger.info(
+                f"Processing group notifications for {len(groups)} groups"
+            )
+
+            for group in groups:
+                try:
+                    await self.send_schedule_to_group(group)
+
+                except Exception as e:
+                    logger.error(
+                        f"Error processing group {group[0]}: {e}",
+                        exc_info=True,
+                    )
+                    continue
+
+        except asyncio.TimeoutError:
+            logger.warning(
+                "⚠️ Database query timeout in process_group_notifications"
+            )
+
+        except Exception as e:
+            logger.error(
+                f"❌ Error in process_group_notifications: {e}",
+                exc_info=True,
+            )
+
     async def send_schedule_to_user(self, user):
         try:
             user_id = user[0]
-            if not is_valid_user_id(user_id):
-                logger.error(f"Invalid user_id: {user_id}")
-                return
+
 
             group_name = user[6]
             study_form = user[14]
@@ -378,10 +426,8 @@ class BotManager:
                 logger.debug(f"No classes for user {user_id}")
                 return
 
-            valid_urls = [url for url in (urls or []) if is_valid_url(url)]
 
-            safe_text = escape_html(schedule_text)
-            await self.send_queue.put((user_id, safe_text, valid_urls))
+            await self.send_queue.put((user_id, schedule_text, urls))
 
             try:
                 await asyncio.wait_for(
@@ -392,6 +438,80 @@ class BotManager:
 
         except Exception as e:
             logger.error(f"❌ Error in send_schedule_to_user: {e}", exc_info=True)
+
+    async def send_schedule_to_group(self, group):
+        try:
+            group_id = group[0]
+            group_name = group[5]
+            study_form = group[6]
+
+            today = datetime.datetime.now().date()
+
+            result, urls = await asyncio.wait_for(
+                get_timetable(
+                    group_name=group_name,
+                    offset=0,
+                    form=study_form,
+                ),
+                timeout=10.0,
+            )
+
+            if not result:
+                logger.debug(
+                    f"No timetable result for group {group_id}"
+                )
+                return
+
+            schedule_text = (
+                result[0]
+                if isinstance(result, tuple)
+                else result
+            )
+
+            if any(
+                phrase in schedule_text
+                for phrase in [
+                    "Дата находится вне диапазона учебного семестра",
+                    "Нет занятий",
+                ]
+            ):
+                logger.debug(
+                    f"No classes for group {group_id}"
+                )
+
+                # Важно: помечаем как отправленное,
+                # чтобы каждую минуту не проверять эту же группу.
+                await update_group_last_notify_date(
+                    group_id,
+                    today,
+                )
+
+                return
+
+            await self.group_send_queue.put(
+                (
+                    group_id,
+                    schedule_text,
+                    urls,
+                )
+            )
+
+            await asyncio.wait_for(
+                update_group_last_notify_date(group_id, today),
+                timeout=5.0,
+            )
+
+        except asyncio.TimeoutError:
+            logger.warning(
+                f"Timetable fetch timeout for group {group_id}"
+            )
+
+        except Exception as e:
+            logger.error(
+                f"❌ Error in send_schedule_to_group "
+                f"{group_id}: {e}",
+                exc_info=True,
+            )
 
     async def sender_worker(self):
         logger.info("🚀 Sender worker started")
@@ -413,13 +533,8 @@ class BotManager:
             try:
                 await self.rate_limiter.acquire()
 
-                if not is_valid_user_id(user_id):
-                    logger.error(f"Invalid user_id in queue: {user_id}")
-                    self.send_queue.task_done()
-                    continue
-
                 await self.bot.send_message(
-                    user_id, text, reply_markup=timetable_keyboard(urls)
+                    chat_id=user_id, text=text, reply_markup=timetable_keyboard(urls=urls)
                 )
                 logger.debug(f"✅ Message sent to {user_id}")
 
@@ -427,6 +542,52 @@ class BotManager:
                 logger.error(f"❌ Send error to {user_id}: {e}")
             finally:
                 self.send_queue.task_done()
+
+    async def group_sender_worker(self):
+        logger.info("🚀 Group sender worker started")
+
+        while not self._shutdown_event.is_set():
+            try:
+                group_id, text, urls = await asyncio.wait_for(
+                    self.group_send_queue.get(),
+                    timeout=1.0,
+                )
+
+            except asyncio.TimeoutError:
+                continue
+
+            except asyncio.CancelledError:
+                logger.info("Group sender worker cancelled")
+                break
+
+            except Exception as e:
+                logger.error(
+                    f"Error getting group message from queue: {e}"
+                )
+                continue
+
+            try:
+                await self.rate_limiter.acquire()
+
+
+                await self.bot.send_message(
+                    chat_id=group_id,
+                    text=text,
+                    parse_mode="HTML"
+                )
+
+                logger.debug(
+                    f"✅ Group message sent to {group_id}"
+                )
+
+            except Exception as e:
+                logger.error(
+                    f"❌ Group send error to {group_id}: {e}",
+                    exc_info=True,
+                )
+
+            finally:
+                self.group_send_queue.task_done()
 
     # ================== SHUTDOWN ==================
 

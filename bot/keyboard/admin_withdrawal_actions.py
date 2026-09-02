@@ -1,4 +1,5 @@
-from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
+from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
+
 
 def withdrawal_actions_kb(app_number: int):
     return InlineKeyboardMarkup(
@@ -22,7 +23,7 @@ def withdrawal_actions_kb(app_number: int):
             [
                 InlineKeyboardButton(
                     text="⬅️ Назад",
-                    callback_data=f"back_to_withdrawal_list"
+                    callback_data="back_to_withdrawal_list"
                 )
             ]
         ]
