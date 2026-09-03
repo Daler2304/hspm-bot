@@ -14,12 +14,15 @@ from aiogram.types import (
 )
 from db.group_admin import (
     add_group,
+    get_group,
     get_group_id,
     get_group_notify,
     get_group_notify_time,
     get_linked_group,
+    get_thread_id,
     set_group_notify,
     set_group_notify_time,
+    set_thread_id,
     unlink_group,
 )
 
@@ -53,8 +56,17 @@ async def for_admins(call: CallbackQuery, state: FSMContext):
         await state.set_state(WaitingForForwardMessage.waiting)
         await call.message.answer("Добавьте бота в <b>группу</b>\nПосле нажмите на кнопку ниже", reply_markup=keyboard)
     else:
+        text = ""
+        thread_id = await get_thread_id(owner_id=call.from_user.id)
+
+        if thread_id:
+            text = "🗑Удалить тему"
+            text_to_msg = "Тема: <b>📚 Расписание</b>"
+        else:
+            text = "📝Создать новую тему"
+            text_to_msg = ""
         chat = await call.bot.get_chat(group)
-        await call.message.edit_text(f"⚙️<b>Настройки группы</b>\n\nПривязанная группа: <b>{chat.title}</b>", reply_markup=group_settings())
+        await call.message.edit_text(f"⚙️<b>Настройки группы</b>\n\nПривязанная группа: <b>{chat.title}</b>\n{text_to_msg}", reply_markup=group_settings(topic_text=text))
 
 
 @router.message(F.chat_shared, WaitingForForwardMessage.waiting)
@@ -74,7 +86,7 @@ async def group_selected(message: Message, state: FSMContext):
 
             await add_group(group_id=chat.chat_id, owner_id=message.from_user.id)
             getChat = await message.bot.get_chat(chat.chat_id)
-            print(getChat.invite_link)
+
             await state.clear()
 
             await message.answer(f"Успешно подключено: <b>{getChat.title}</b>", reply_markup=ReplyKeyboardRemove())
@@ -160,3 +172,36 @@ async def change_time(call: CallbackQuery):
 async def unlink_group_handler(call: CallbackQuery):
     await unlink_group(call.from_user.id)
     await call.message.edit_text(text="✅<b>Группа успешно отвязана</b>", reply_markup=main_menu())
+
+
+@router.callback_query(F.data=="create_new_topic")
+async def create_new_topic_handler(call: CallbackQuery):
+    group_id = await get_group(owner_id=call.from_user.id)
+    thread_id = await get_thread_id(call.from_user.id)
+    if thread_id:
+        await call.answer(text="Можно создать только одну тему", show_alert=True)
+        return
+    try:
+        name = "📚 Расписание"
+        topic = await call.bot.create_forum_topic(chat_id=group_id, name=name)
+        if topic:
+            await set_thread_id(owner_id=call.from_user.id,thread_id=topic.message_thread_id)
+        await call.message.edit_text(text=f"✅Новая тема создана: <b>{name}</b>", reply_markup=group_settings("🗑Удалить тему"))
+    except:
+        await call.answer(
+            text="Не удалось создать тему.\nНазначьте бота администратором группы с правом «Управление темами».",
+            show_alert=True
+        )
+
+@router.callback_query(F.data=="delete_topic")
+async def delete_topic_handler(call: CallbackQuery):
+    group_id = await get_group(owner_id=call.from_user.id)
+    thread_id = await get_thread_id(owner_id=call.from_user.id)
+
+    try:
+        await call.bot.delete_forum_topic(chat_id=group_id, message_thread_id=thread_id)
+        await call.message.edit_text(text="✅Успешно удалена тема: 📚 Расписание", reply_markup=group_settings(topic_text="📝Создать новую тему"))
+    except Exception as e:
+        ...
+    finally:
+        await set_thread_id(owner_id=call.from_user.id, thread_id=None)

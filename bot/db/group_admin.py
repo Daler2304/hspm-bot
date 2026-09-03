@@ -5,8 +5,8 @@ from db.queries import execute_query
 
 async def get_group(owner_id: int):
     query = "SELECT * FROM groups WHERE owner_id = %s"
-    req = await execute_query(query=query, params=(owner_id,))
-    print(req)
+    req = await execute_query(query=query, params=(owner_id,), fetch="one")
+
     return req[0] if req else None
 
 
@@ -78,7 +78,8 @@ async def get_allowed_notify_groups():
             g.last_notify_date,
             g.allow_notify,
             u.group_name,
-            u.study_form
+            u.study_form,
+            g.thread_id
         FROM groups AS g
         JOIN users AS u
             ON u.user_id = g.owner_id
@@ -105,3 +106,13 @@ async def update_group_last_notify_date(group_id: int, date):
         """,
         (date, group_id),
     )
+
+
+async def set_thread_id(owner_id, thread_id):
+    query = "UPDATE groups SET thread_id = %s WHERE owner_id = %s"
+    await execute_query(query=query, params=(thread_id, owner_id))
+
+async def get_thread_id(owner_id):
+    query = "SELECT thread_id FROM groups WHERE owner_id = %s"
+    req = await execute_query(query=query, params=(owner_id,), fetch="one")
+    return req[0]

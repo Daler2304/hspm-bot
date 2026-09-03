@@ -4,7 +4,6 @@ import datetime
 import logging
 import os
 import sys
-from html import escape
 from urllib.parse import urlparse
 
 from db.group_admin import get_allowed_notify_groups, update_group_last_notify_date
@@ -333,10 +332,10 @@ class BotManager:
             )
 
             if not users:
-                logger.info("No users to notify")
+                logger.debug("No users to notify")
                 return
 
-            logger.info(f"Processing notifications for {len(users)} users")
+            logger.debug(f"Processing notifications for {len(users)} users")
 
             for user in users:
                 try:
@@ -358,10 +357,10 @@ class BotManager:
             )
 
             if not groups:
-                logger.info("No groups to notify")
+                logger.debug("No groups to notify")
                 return
 
-            logger.info(
+            logger.debug(
                 f"Processing group notifications for {len(groups)} groups"
             )
 
@@ -444,6 +443,7 @@ class BotManager:
             group_id = group[0]
             group_name = group[5]
             study_form = group[6]
+            message_thread_id = group[7]
 
             today = datetime.datetime.now().date()
 
@@ -493,6 +493,7 @@ class BotManager:
                     group_id,
                     schedule_text,
                     urls,
+                    message_thread_id
                 )
             )
 
@@ -548,7 +549,7 @@ class BotManager:
 
         while not self._shutdown_event.is_set():
             try:
-                group_id, text, urls = await asyncio.wait_for(
+                group_id, text, urls, message_thread_id = await asyncio.wait_for(
                     self.group_send_queue.get(),
                     timeout=1.0,
                 )
@@ -573,6 +574,7 @@ class BotManager:
                 await self.bot.send_message(
                     chat_id=group_id,
                     text=text,
+                    message_thread_id=message_thread_id,
                     parse_mode="HTML"
                 )
 
