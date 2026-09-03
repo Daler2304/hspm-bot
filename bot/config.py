@@ -1,4 +1,5 @@
 import os
+
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -6,7 +7,6 @@ load_dotenv()
 BOT_TOKEN = os.getenv('TOKEN')
 ADMIN_ID = os.getenv('ADMIN_ID')
 
-REDIS_URL = "redis://:D2a3l0e4r@176.108.244.79:6379/1"
 
 DB_CONFIG = {
     "host": os.getenv('DB_HOST'),
