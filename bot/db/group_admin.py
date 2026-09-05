@@ -41,19 +41,16 @@ async def get_group_notify_time(owner_id):
 
 async def get_group_notify(owner_id):
     query = """
-    select allowed_notify from users where user_id = %s"""
+    select allow_notify from groups where owner_id = %s"""
     res = await execute_query(query=query, params=(owner_id,), fetch='one')
 
     return res[0] if res else None
 
 
-async def set_group_notify(owner_id):
-    row = await execute_query(
-        query="UPDATE groups SET allow_notify = NOT allow_notify WHERE owner_id = %s RETURNING allow_notify",
-        params=(owner_id,),
-        fetch="one")
-
-    return row[0]
+async def set_group_notify(owner_id, value):
+    await execute_query(
+        query="UPDATE groups SET allow_notify = %s WHERE owner_id = %s",
+        params=(value, owner_id))
 
 
 async def set_group_notify_time(owner_id, time):

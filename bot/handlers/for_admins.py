@@ -1,5 +1,6 @@
 import logging
 import traceback
+from operator import ge
 
 from aiogram import F, Router
 from aiogram.exceptions import TelegramBadRequest
@@ -124,7 +125,9 @@ async def group_notify_settings_handler(call: CallbackQuery):
 async def turn_group_notify_handler(call: CallbackQuery):
     user_id = call.from_user.id
 
-    new_status = await set_group_notify(user_id)
+    allow_notify = await get_group_notify(user_id)
+    new_status = not allow_notify
+    await set_group_notify(user_id, new_status)
 
     if not new_status:
         await call.message.edit_text(
