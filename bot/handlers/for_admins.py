@@ -1,6 +1,5 @@
 import logging
 import traceback
-from operator import ge
 
 from aiogram import F, Router
 from aiogram.exceptions import TelegramBadRequest
@@ -36,26 +35,32 @@ router = Router()
 
 keyboard = ReplyKeyboardMarkup(
     keyboard=[
-        [KeyboardButton(text="Отправить группу",
-            request_chat=KeyboardButtonRequestChat(
-                request_id=1,
-                chat_is_channel=False,
-
-                user_administrator_rights=None,
-
-                bot_administrator_rights=None
-            ))],
-        [KeyboardButton(text="Отменить", style="danger")]
+        [
+            KeyboardButton(
+                text="Отправить группу",
+                request_chat=KeyboardButtonRequestChat(
+                    request_id=1,
+                    chat_is_channel=False,
+                    user_administrator_rights=None,
+                    bot_administrator_rights=None,
+                ),
+            )
+        ],
+        [KeyboardButton(text="Отменить", style="danger")],
     ],
-    resize_keyboard=True)
+    resize_keyboard=True,
+)
 
 
-@router.callback_query(F.data=="for_admins")
+@router.callback_query(F.data == "for_admins")
 async def for_admins(call: CallbackQuery, state: FSMContext):
     group = await get_linked_group(owner_id=call.message.chat.id)
     if not group:
         await state.set_state(WaitingForForwardMessage.waiting)
-        await call.message.answer("Добавьте бота в <b>группу</b>\nПосле нажмите на кнопку ниже", reply_markup=keyboard)
+        await call.message.answer(
+            "Добавьте бота в <b>группу</b>\nПосле нажмите на кнопку ниже",
+            reply_markup=keyboard,
+        )
     else:
         text = ""
         thread_id = await get_thread_id(owner_id=call.from_user.id)
@@ -67,7 +72,10 @@ async def for_admins(call: CallbackQuery, state: FSMContext):
             text = "📝Создать новую тему"
             text_to_msg = ""
         chat = await call.bot.get_chat(group)
-        await call.message.edit_text(f"⚙️<b>Настройки группы</b>\n\nПривязанная группа: <b>{chat.title}</b>\n{text_to_msg}", reply_markup=group_settings(topic_text=text))
+        await call.message.edit_text(
+            f"⚙️<b>Настройки группы</b>\n\nПривязанная группа: <b>{chat.title}</b>\n{text_to_msg}",
+            reply_markup=group_settings(topic_text=text),
+        )
 
 
 @router.message(F.chat_shared, WaitingForForwardMessage.waiting)
@@ -81,8 +89,7 @@ async def group_selected(message: Message, state: FSMContext):
 
         try:
             await message.bot.get_chat_member(
-                chat_id=chat.chat_id,
-                user_id=message.bot.id
+                chat_id=chat.chat_id, user_id=message.bot.id
             )
 
             await add_group(group_id=chat.chat_id, owner_id=message.from_user.id)
@@ -90,7 +97,10 @@ async def group_selected(message: Message, state: FSMContext):
 
             await state.clear()
 
-            await message.answer(f"Успешно подключено: <b>{getChat.title}</b>", reply_markup=ReplyKeyboardRemove())
+            await message.answer(
+                f"Успешно подключено: <b>{getChat.title}</b>",
+                reply_markup=ReplyKeyboardRemove(),
+            )
         except:
             await message.answer("Сначала добавьте бота в этот чат")
 
@@ -103,7 +113,7 @@ async def cancel_sending_group_handler(message: Message, state: FSMContext):
     await message.answer("📃<b>Главное меню</b>", reply_markup=main_menu())
 
 
-@router.callback_query(F.data=="group_notify_settings")
+@router.callback_query(F.data == "group_notify_settings")
 async def group_notify_settings_handler(call: CallbackQuery):
     notify = await get_group_notify(owner_id=call.from_user.id)
 
@@ -111,8 +121,7 @@ async def group_notify_settings_handler(call: CallbackQuery):
         notification_time = await get_group_notify_time(call.from_user.id)
 
         await call.message.edit_text(
-            f"Текущее время уведомлений\n"
-            f"<b>{notification_time:%H:%M}</b>",
+            f"Текущее время уведомлений\n<b>{notification_time:%H:%M}</b>",
             reply_markup=group_time_kb(notification_time),
         )
     else:
@@ -120,6 +129,7 @@ async def group_notify_settings_handler(call: CallbackQuery):
             "<b>Уведомления выключены</b>",
             reply_markup=enable_group_time_kb("🔔 Включить уведомления"),
         )
+
 
 @router.callback_query(F.data == "turn_group_notify")
 async def turn_group_notify_handler(call: CallbackQuery):
@@ -138,15 +148,18 @@ async def turn_group_notify_handler(call: CallbackQuery):
         notification_time = await get_group_notify_time(user_id)
 
         await call.message.edit_text(
-            f"Текущее время уведомлений\n"
-            f"<b>{notification_time:%H:%M}</b>",
+            f"Текущее время уведомлений\n<b>{notification_time:%H:%M}</b>",
             reply_markup=group_time_kb(notification_time),
         )
 
     await call.answer()
 
 
-@router.callback_query(F.data.in_(["group_hour_up", "group_hour_down", "group_minute_up", "group_minute_down"]))
+@router.callback_query(
+    F.data.in_(
+        ["group_hour_up", "group_hour_down", "group_minute_up", "group_minute_down"]
+    )
+)
 async def change_time(call: CallbackQuery):
     t = await get_group_notify_time(call.from_user.id)
 
@@ -171,13 +184,15 @@ async def change_time(call: CallbackQuery):
         logging.error(traceback.format_exc())
 
 
-@router.callback_query(F.data=="unlink_group")
+@router.callback_query(F.data == "unlink_group")
 async def unlink_group_handler(call: CallbackQuery):
     await unlink_group(call.from_user.id)
-    await call.message.edit_text(text="✅<b>Группа успешно отвязана</b>", reply_markup=main_menu())
+    await call.message.edit_text(
+        text="✅<b>Группа успешно отвязана</b>", reply_markup=main_menu()
+    )
 
 
-@router.callback_query(F.data=="create_new_topic")
+@router.callback_query(F.data == "create_new_topic")
 async def create_new_topic_handler(call: CallbackQuery):
     group_id = await get_group(owner_id=call.from_user.id)
     thread_id = await get_thread_id(call.from_user.id)
@@ -188,22 +203,31 @@ async def create_new_topic_handler(call: CallbackQuery):
         name = "📚 Расписание"
         topic = await call.bot.create_forum_topic(chat_id=group_id, name=name)
         if topic:
-            await set_thread_id(owner_id=call.from_user.id,thread_id=topic.message_thread_id)
-        await call.message.edit_text(text=f"✅Новая тема создана: <b>{name}</b>", reply_markup=group_settings("🗑Удалить тему"))
+            await set_thread_id(
+                owner_id=call.from_user.id, thread_id=topic.message_thread_id
+            )
+        await call.message.edit_text(
+            text=f"✅Новая тема создана: <b>{name}</b>",
+            reply_markup=group_settings("🗑Удалить тему"),
+        )
     except:
         await call.answer(
             text="Не удалось создать тему.\nНазначьте бота администратором группы с правом «Управление темами».",
-            show_alert=True
+            show_alert=True,
         )
 
-@router.callback_query(F.data=="delete_topic")
+
+@router.callback_query(F.data == "delete_topic")
 async def delete_topic_handler(call: CallbackQuery):
     group_id = await get_group(owner_id=call.from_user.id)
     thread_id = await get_thread_id(owner_id=call.from_user.id)
 
     try:
         await call.bot.delete_forum_topic(chat_id=group_id, message_thread_id=thread_id)
-        await call.message.edit_text(text="✅Успешно удалена тема: 📚 Расписание", reply_markup=group_settings(topic_text="📝Создать новую тему"))
+        await call.message.edit_text(
+            text="✅Успешно удалена тема: 📚 Расписание",
+            reply_markup=group_settings(topic_text="📝Создать новую тему"),
+        )
     except Exception as e:
         ...
     finally:
