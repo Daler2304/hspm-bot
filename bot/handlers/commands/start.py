@@ -1,17 +1,14 @@
 from aiogram import Router
-from aiogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.filters import Command
-
+from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
 from config import ADMIN_ID
-from db.queries import register_user, get_user
-
+from db.queries import get_user, register_user
 from keyboard.study_form import study_form
 
 router = Router()
 
 @router.message(Command("start"))
 async def start(message: Message):
-
     if len(message.text.split(" ")) == 2 and str(message.from_user.id) != str(message.text.split(" ")[-1]):
         ref_id = message.text.split(" ")[-1]
     else:
@@ -43,5 +40,4 @@ async def start(message: Message):
             text="По вашей ссылке присоединился новый пользователь:",
             reply_markup=kb
         )
-    await message.answer(f"👋Привет! Это бот расписания «ВШПМ».", reply_markup=study_form())
-
+    await message.answer("👋Привет! Это бот расписания «ВШПМ».", reply_markup=study_form())

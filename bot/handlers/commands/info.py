@@ -1,8 +1,6 @@
-from aiogram import Router
-from aiogram.types import Message
+from aiogram import Router, html
 from aiogram.filters import Command
-from aiogram import html
-
+from aiogram.types import Message
 from keyboard.agreement import agreement_link
 from version import __version__, __version_time__
 

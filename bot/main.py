@@ -69,6 +69,7 @@ from middleware.agreement import AgreementMiddleware
 from middleware.group_check import GroupCheckMiddleware
 from middleware.is_blocked import BlockedMiddleware
 from middleware.last_activity import LastActivityMiddleware
+from middleware.private_chat import PrivateChatMiddleware
 
 # ================== UTILITIES ==================
 
@@ -245,6 +246,8 @@ class BotManager:
             # Middleware
             self.dp.message.middleware(BlockedMiddleware())
             self.dp.callback_query.middleware(BlockedMiddleware())
+            self.dp.message.middleware(PrivateChatMiddleware())
+            self.dp.callback_query.middleware(PrivateChatMiddleware())
             self.dp.message.middleware(LastActivityMiddleware())
             self.dp.callback_query.middleware(LastActivityMiddleware())
             self.dp.message.middleware(AgreementMiddleware())

@@ -11,5 +11,5 @@ def agreement_keyboard():
 
 def agreement_link():
     builder = InlineKeyboardBuilder()
-    builder.add(InlineKeyboardButton(text="📕 Пользовательское соглашение", url="https://telegra.ph/Polzovatelskoe-soglashenie-bota-hspm-robot-02-07", style="primary"))
+    builder.add(InlineKeyboardButton(text="📕 Пользовательское соглашение", url="https://telegra.ph/Polzovatelskoe-soglashenie-bota-hspm-robot-02-07"))
     return builder.as_markup()

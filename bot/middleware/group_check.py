@@ -1,10 +1,19 @@
-from aiogram import BaseMiddleware, html
-from aiogram.types import Message, CallbackQuery
-from typing import Any, Callable, Awaitable, Dict
+from collections.abc import Awaitable, Callable
+from typing import Any
 
-from keyboard.main import main_menu
+from aiogram import BaseMiddleware, html
+from aiogram.types import CallbackQuery, Message
+from config import (
+    FORMS,
+    IMT_DAY,
+    IMT_EVENING,
+    IMT_MAGISTER,
+    IPTO_DAY,
+    IPTO_EVENING,
+    IPTO_MAGISTER,
+)
 from db.queries import get_user_group
-from config import IMT_EVENING, IMT_MAGISTER, IMT_DAY, IPTO_EVENING, IPTO_DAY, IPTO_MAGISTER, FORMS
+from keyboard.main import main_menu
 from keyboard.study_form import study_form
 
 # callback-и, которые относятся к выбору формы/института/группы
@@ -21,9 +30,9 @@ class GroupCheckMiddleware(BaseMiddleware):
 
     async def __call__(
         self,
-        handler: Callable[[Any, Dict[str, Any]], Awaitable[Any]],
+        handler: Callable[[Any, dict[str, Any]], Awaitable[Any]],
         event: Message | CallbackQuery,
-        data: Dict[str, Any]
+        data: dict[str, Any]
     ):
         user_id = event.from_user.id
 

@@ -48,7 +48,7 @@ async def profile_callback(call: CallbackQuery):
         ref_link = f"https://t.me/hspm_robot?start={call.message.chat.id}"
 
         text = """👨‍🎓 ВШПМ Расписание 📚\n\n✅ Актуальное расписание\n✅ Быстрый доступ\n\nПрисоединяйся!"""
-        uid = call.message.from_user.id
+        uid = call.from_user.id
 
         link = f"https://t.me/share/url?text={text}&url={ref_link}"
 
